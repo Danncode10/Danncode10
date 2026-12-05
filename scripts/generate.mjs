@@ -11,6 +11,7 @@ import { languages } from './lib/cards/languages.mjs';
 import { skyline } from './lib/cards/skyline.mjs';
 import { projects } from './lib/cards/projects.mjs';
 import { lab } from './lib/cards/lab.mjs';
+import { tech } from './lib/cards/tech.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'assets');
@@ -24,6 +25,7 @@ const cards = {
   // Builders under a key ending in '*' return { file: svg } for several files.
   'project-*': projects,
   'lab.svg': lab,
+  'tech.svg': tech,
 };
 
 const data = await loadProfile(login);

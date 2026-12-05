@@ -1,5 +1,5 @@
 [
-  { "label": "Robotics & vision", "accent": "#5eead4", "icons": ["ros", "opencv", "arduino", "raspberrypi", "cplusplus", "python"] },
+  { "label": "Robotics & electronics", "accent": "#5eead4", "icons": ["ros", "opencv", "arduino", "espressif", "raspberrypi", "cplusplus", "python"] },
   { "label": "AI & data", "accent": "#a78bfa", "icons": ["claude", "googlegemini", "pytorch", "tensorflow", "numpy", "pandas", "scikitlearn"] },
   { "label": "Web & backend", "accent": "#ff7a59", "icons": ["typescript", "javascript", "react", "nextdotjs", "tailwindcss", "nodedotjs", "fastapi", "supabase", "postgresql"] },
   { "label": "Desktop, mobile & ops", "accent": "#f5c26b", "icons": ["rust", "tauri", "expo", "docker", "vercel", "githubactions", "git", "linux", "pnpm", "discord"] }
