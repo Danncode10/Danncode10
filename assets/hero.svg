@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" fill="none" role="img" aria-label="Lester Dann Lopez — Robotics, AI agents and full-stack development">
+<title>Lester Dann Lopez — Robotics, AI agents and full-stack development</title>
+<style>
+  .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  
+  .drift1{animation:drift1 22s ease-in-out infinite alternate}
+  .drift2{animation:drift2 26s ease-in-out infinite alternate}
+  .drift3{animation:drift3 18s ease-in-out infinite alternate}
+  @keyframes drift1{to{transform:translate(160px,60px) scale(1.15)}}
+  @keyframes drift2{to{transform:translate(-200px,-40px) scale(0.9)}}
+  @keyframes drift3{to{transform:translate(-120px,90px) scale(1.2)}}
+  .rise{animation:rise .9s cubic-bezier(.2,.8,.2,1) backwards}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .blink{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .pulse{animation:pulse 2s ease-out infinite;transform-origin:88px 96px}
+  @keyframes pulse{from{opacity:.7;transform:scale(1)}to{opacity:0;transform:scale(3)}}
+  .ring{animation:ring 3.2s ease-out infinite;transform-origin:948px 226px}
+  .ring.b{animation-delay:1.6s}
+  @keyframes ring{from{opacity:.55;transform:scale(1)}to{opacity:0;transform:scale(2.6)}}
+  .spin{animation:spin 60s linear infinite;transform-origin:948px 226px}
+  .spin.rev{animation-duration:90s;animation-direction:reverse}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .trail{animation:trail linear infinite}
+  @keyframes trail{to{stroke-dashoffset:-940}}
+  .bob{animation:bob 5s ease-in-out infinite}
+  @keyframes bob{50%{transform:translateY(-8px)}}
+  .eye{animation:eye 4s infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes eye{0%,44%,50%,100%{transform:scaleY(1)}47%{transform:scaleY(.1)}}
+  .flow{stroke-dasharray:6 10;animation:flow 1.4s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-32}}
+  .shine{animation:shine 6s ease-in-out infinite}
+  @keyframes shine{0%,100%{transform:translateX(-700px)}60%{transform:translateX(900px)}}
+</style>
+
+<defs>
+  <clipPath id="clip"><rect width="1200" height="460" rx="28"/></clipPath>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+  <filter id="soft" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.05 0"/></filter>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#fff" stroke-opacity="0.05"/></pattern>
+  <radialGradient id="gridFade" cx="0.72" cy="0.45" r="0.6"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="gridMask"><rect width="1200" height="460" fill="url(#gridFade)"/></mask>
+  <linearGradient id="name" x1="72" y1="0" x2="700" y2="0" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#ffb38a"/><stop offset="1" stop-color="#ff7a59"/>
+  </linearGradient>
+  <linearGradient id="shineGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="nameClip"><text class="sans" x="70" y="234" font-size="66" font-weight="800" letter-spacing="-2">Lester Dann Lopez</text></clipPath>
+  <radialGradient id="core" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#ffb38a"/><stop offset="0.6" stop-color="#ff7a59"/><stop offset="1" stop-color="#d97757"/></radialGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7a59" stop-opacity="0"/><stop offset="0.5" stop-color="#ff7a59"/><stop offset="1" stop-color="#ff7a59" stop-opacity="0"/></linearGradient>
+  <clipPath id="tc0"><rect x="100" y="274" height="30" width="0">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite" calcMode="discrete" values="0.0;11.5;23.0;34.5;46.0;57.5;68.9;80.4;91.9;103.4;114.9;126.4;137.9;149.4;160.9;172.4;183.9;195.3;206.8;218.3;229.8;241.3;252.8;264.3;275.8;287.3;298.8;310.3;321.7;333.2;344.7;356.2;367.7;379.2;390.7;402.2;413.7;425.2;436.7;448.1;459.6;471.1;482.6;494.1;505.6;505.6;442.4;379.2;316.0;252.8;189.6;126.4;63.2;0.0;0.0" keyTimes="0.0000;0.0023;0.0045;0.0068;0.0091;0.0114;0.0136;0.0159;0.0182;0.0205;0.0227;0.0250;0.0273;0.0295;0.0318;0.0341;0.0364;0.0386;0.0409;0.0432;0.0455;0.0477;0.0500;0.0523;0.0545;0.0568;0.0591;0.0614;0.0636;0.0659;0.0682;0.0705;0.0727;0.0750;0.0773;0.0795;0.0818;0.0841;0.0864;0.0886;0.0909;0.0932;0.0955;0.0977;0.1000;0.2000;0.2035;0.2069;0.2104;0.2139;0.2174;0.2208;0.2243;0.2278;1.0000"/>
+    </rect></clipPath>
+<clipPath id="tc1"><rect x="100" y="274" height="30" width="0">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite" calcMode="discrete" values="0.0;0.0;11.5;23.0;34.5;46.0;57.5;69.0;80.5;92.0;103.5;115.0;126.4;137.9;149.4;160.9;172.4;183.9;195.4;206.9;218.4;229.9;241.4;252.9;264.4;275.9;287.4;298.9;310.4;321.9;333.4;344.9;356.4;367.8;379.3;390.8;402.3;413.8;425.3;436.8;448.3;459.8;471.3;482.8;482.8;422.4;362.1;301.8;241.4;181.0;120.7;60.3;0.0;0.0" keyTimes="0.0000;0.2500;0.2524;0.2548;0.2571;0.2595;0.2619;0.2643;0.2667;0.2690;0.2714;0.2738;0.2762;0.2786;0.2810;0.2833;0.2857;0.2881;0.2905;0.2929;0.2952;0.2976;0.3000;0.3024;0.3048;0.3071;0.3095;0.3119;0.3143;0.3167;0.3190;0.3214;0.3238;0.3262;0.3286;0.3310;0.3333;0.3357;0.3381;0.3405;0.3429;0.3452;0.3476;0.3500;0.4500;0.4535;0.4569;0.4604;0.4639;0.4674;0.4708;0.4743;0.4778;1.0000"/>
+    </rect></clipPath>
+<clipPath id="tc2"><rect x="100" y="274" height="30" width="0">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite" calcMode="discrete" values="0.0;0.0;11.5;23.0;34.4;45.9;57.4;68.9;80.4;91.9;103.3;114.8;126.3;137.8;149.3;160.7;172.2;183.7;195.2;206.7;218.2;229.6;241.1;252.6;264.1;275.6;287.0;298.5;310.0;321.5;333.0;344.4;355.9;367.4;378.9;390.4;401.9;413.3;424.8;436.3;447.8;459.3;470.7;482.2;493.7;505.2;516.7;528.2;539.6;551.1;562.6;562.6;492.3;422.0;351.6;281.3;211.0;140.7;70.3;0.0;0.0" keyTimes="0.0000;0.5000;0.5020;0.5041;0.5061;0.5082;0.5102;0.5122;0.5143;0.5163;0.5184;0.5204;0.5224;0.5245;0.5265;0.5286;0.5306;0.5327;0.5347;0.5367;0.5388;0.5408;0.5429;0.5449;0.5469;0.5490;0.5510;0.5531;0.5551;0.5571;0.5592;0.5612;0.5633;0.5653;0.5673;0.5694;0.5714;0.5735;0.5755;0.5776;0.5796;0.5816;0.5837;0.5857;0.5878;0.5898;0.5918;0.5939;0.5959;0.5980;0.6000;0.7000;0.7035;0.7069;0.7104;0.7139;0.7174;0.7208;0.7243;0.7278;1.0000"/>
+    </rect></clipPath>
+<clipPath id="tc3"><rect x="100" y="274" height="30" width="0">
+      <animate attributeName="width" dur="18s" repeatCount="indefinite" calcMode="discrete" values="0.0;0.0;11.5;23.0;34.5;45.9;57.4;68.9;80.4;91.9;103.4;114.9;126.3;137.8;149.3;160.8;172.3;183.8;195.2;206.7;218.2;229.7;241.2;252.7;264.2;275.6;287.1;298.6;310.1;321.6;333.1;344.6;356.0;367.5;379.0;390.5;402.0;413.5;424.9;436.4;447.9;459.4;470.9;482.4;493.9;505.3;516.8;528.3;539.8;539.8;472.3;404.8;337.4;269.9;202.4;134.9;67.5;0.0;0.0" keyTimes="0.0000;0.7500;0.7521;0.7543;0.7564;0.7585;0.7606;0.7628;0.7649;0.7670;0.7691;0.7713;0.7734;0.7755;0.7777;0.7798;0.7819;0.7840;0.7862;0.7883;0.7904;0.7926;0.7947;0.7968;0.7989;0.8011;0.8032;0.8053;0.8074;0.8096;0.8117;0.8138;0.8160;0.8181;0.8202;0.8223;0.8245;0.8266;0.8287;0.8309;0.8330;0.8351;0.8372;0.8394;0.8415;0.8436;0.8457;0.8479;0.8500;0.9500;0.9535;0.9569;0.9604;0.9639;0.9674;0.9708;0.9743;0.9778;1.0000"/>
+    </rect></clipPath>
+</defs>
+
+<g clip-path="url(#clip)">
+  <rect width="1200" height="460" fill="#0a0a0f"/>
+  <g filter="url(#blur)" opacity="0.75">
+    <circle class="drift1" cx="160" cy="-20" r="210" fill="#d97757" opacity="0.42"/>
+    <circle class="drift2" cx="980" cy="420" r="240" fill="#a78bfa" opacity="0.32"/>
+    <circle class="drift3" cx="1080" cy="40" r="170" fill="#f5c26b" opacity="0.28"/>
+    <circle class="drift1" cx="620" cy="470" r="150" fill="#5eead4" opacity="0.14"/>
+  </g>
+  <rect width="1200" height="460" fill="url(#grid)" mask="url(#gridMask)"/>
+  <rect width="1200" height="460" filter="url(#grain)"/>
+
+  <!-- circuit traces feeding the core -->
+  <g stroke="#ff7a59" stroke-opacity="0.35" stroke-width="1.4" fill="none">
+    <path class="flow" d="M 700 64 H 790 L 840 114 H 870"/>
+    <path class="flow" d="M 1200 404 H 1080 L 1040 364 H 1010" style="animation-delay:-.5s"/>
+    <path class="flow" d="M 1200 150 H 1130 L 1080 190 H 1040" style="animation-delay:-.9s"/>
+  </g>
+
+  <!-- orbit system -->
+  <circle class="spin" cx="948" cy="226" r="206" stroke="#f1efe9" stroke-opacity="0.08" stroke-dasharray="2 8"/>
+  <circle class="spin rev" cx="948" cy="226" r="128" stroke="#ff7a59" stroke-opacity="0.18" stroke-dasharray="1 5"/>
+  <circle class="ring" cx="948" cy="226" r="56" stroke="#ff7a59" stroke-width="1.5"/>
+  <circle class="ring b" cx="948" cy="226" r="56" stroke="#ff7a59" stroke-width="1.5"/>
+  <g transform="rotate(-18 948 226)">
+    <path id="orb0" d="M 758 226 a 190 62 0 1 0 380 0 a 190 62 0 1 0 -380 0" stroke="#f1efe9" stroke-opacity="0.09" stroke-width="1.2"/>
+    <path d="M 758 226 a 190 62 0 1 0 380 0 a 190 62 0 1 0 -380 0" stroke="#ff7a59" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="40 900" stroke-linecap="round" class="trail" style="animation-duration:9s"/>
+    <circle r="15.600000000000001" fill="#ff7a59" opacity="0.18" filter="url(#soft)"><animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#orb0"/></animateMotion></circle>
+    <circle r="6" fill="#ff7a59"><animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#orb0"/></animateMotion></circle>
+  </g>
+<g transform="rotate(38 948 226)">
+    <path id="orb1" d="M 776 226 a 172 56 0 1 0 344 0 a 172 56 0 1 0 -344 0" stroke="#f1efe9" stroke-opacity="0.09" stroke-width="1.2"/>
+    <path d="M 776 226 a 172 56 0 1 0 344 0 a 172 56 0 1 0 -344 0" stroke="#5eead4" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="40 900" stroke-linecap="round" class="trail" style="animation-duration:13s"/>
+    <circle r="13" fill="#5eead4" opacity="0.18" filter="url(#soft)"><animateMotion dur="13s" repeatCount="indefinite" rotate="auto"><mpath href="#orb1"/></animateMotion></circle>
+    <circle r="5" fill="#5eead4"><animateMotion dur="13s" repeatCount="indefinite" rotate="auto"><mpath href="#orb1"/></animateMotion></circle>
+  </g>
+<g transform="rotate(96 948 226)">
+    <path id="orb2" d="M 798 226 a 150 48 0 1 0 300 0 a 150 48 0 1 0 -300 0" stroke="#f1efe9" stroke-opacity="0.09" stroke-width="1.2"/>
+    <path d="M 798 226 a 150 48 0 1 0 300 0 a 150 48 0 1 0 -300 0" stroke="#f5c26b" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="40 900" stroke-linecap="round" class="trail" style="animation-duration:7s"/>
+    <circle r="11.700000000000001" fill="#f5c26b" opacity="0.18" filter="url(#soft)"><animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#orb2"/></animateMotion></circle>
+    <circle r="4.5" fill="#f5c26b"><animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#orb2"/></animateMotion></circle>
+  </g>
+  <circle cx="948" cy="226" r="74" fill="#ff7a59" opacity="0.35" filter="url(#soft)"/>
+  <circle cx="948" cy="226" r="56" fill="url(#core)"/>
+  <!-- robot face -->
+  <line x1="948" y1="188" x2="948" y2="176" stroke="#0a0a0f" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="948" cy="173" r="5" fill="#5eead4"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <rect x="916" y="204" width="64" height="44" rx="14" fill="#0a0a0f" fill-opacity="0.92"/>
+  <rect class="eye" x="929" y="217" width="10" height="16" rx="5" fill="#5eead4"/>
+  <rect class="eye" x="957" y="217" width="10" height="16" rx="5" fill="#5eead4"/>
+  <g class="bob" style="animation-delay:-0s">
+    <rect x="711" y="104" width="62" height="28" rx="14" fill="#16161f" fill-opacity="0.85" stroke="#262633"/>
+    <circle cx="724" cy="118" r="3" fill="#ff7a59"/>
+    <text class="mono" x="747" y="122" font-size="12" fill="#9a98a6" text-anchor="middle">ROS 2</text>
+  </g>
+<g class="bob" style="animation-delay:-1.2s">
+    <rect x="1001" y="78" width="98" height="28" rx="14" fill="#16161f" fill-opacity="0.85" stroke="#262633"/>
+    <circle cx="1014" cy="92" r="3" fill="#ff7a59"/>
+    <text class="mono" x="1055" y="96" font-size="12" fill="#9a98a6" text-anchor="middle">LLM agents</text>
+  </g>
+<g class="bob" style="animation-delay:-0.6s">
+    <rect x="1053.4" y="338" width="69.19999999999999" height="28" rx="14" fill="#16161f" fill-opacity="0.85" stroke="#262633"/>
+    <circle cx="1066.4" cy="352" r="3" fill="#ff7a59"/>
+    <text class="mono" x="1093" y="356" font-size="12" fill="#9a98a6" text-anchor="middle">OpenCV</text>
+  </g>
+<g class="bob" style="animation-delay:-1.8s">
+    <rect x="793.8" y="398" width="112.39999999999999" height="28" rx="14" fill="#16161f" fill-opacity="0.85" stroke="#262633"/>
+    <circle cx="806.8" cy="412" r="3" fill="#ff7a59"/>
+    <text class="mono" x="855" y="416" font-size="12" fill="#9a98a6" text-anchor="middle">Rust · Tauri</text>
+  </g>
+<g class="bob" style="animation-delay:-2.4s">
+    <rect x="1061.8" y="208" width="76.4" height="28" rx="14" fill="#16161f" fill-opacity="0.85" stroke="#262633"/>
+    <circle cx="1074.8" cy="222" r="3" fill="#ff7a59"/>
+    <text class="mono" x="1105" y="226" font-size="12" fill="#9a98a6" text-anchor="middle">Next.js</text>
+  </g>
+
+  <!-- left copy -->
+  <g class="rise" style="animation-delay:.05s">
+    <rect x="72" y="80" width="346" height="32" rx="16" fill="#0a0a0f" fill-opacity="0.55" stroke="#f1efe9" stroke-opacity="0.14"/>
+    <circle class="pulse" cx="88" cy="96" r="4" fill="#4ade80"/>
+    <circle cx="88" cy="96" r="4" fill="#4ade80"/>
+    <text class="mono" x="102" y="100.5" font-size="12" letter-spacing="1.4" fill="#f1efe9" fill-opacity="0.8">OPEN TO COLLABS · NUEVA VIZCAYA, PH</text>
+  </g>
+  <text class="sans rise" x="72" y="160" font-size="22" fill="#9a98a6" style="animation-delay:.2s">Hi there, I'm</text>
+  <g class="rise" style="animation-delay:.35s">
+    <text class="sans" x="70" y="234" font-size="66" font-weight="800" letter-spacing="-2" fill="url(#name)">Lester Dann Lopez</text>
+    <g clip-path="url(#nameClip)"><rect class="shine" x="0" y="160" width="160" height="90" fill="url(#shineGrad)" transform="skewX(-20)"/></g>
+  </g>
+  <g class="rise" style="animation-delay:.55s">
+    <text class="mono" x="72" y="296" font-size="19" fill="#ff7a59">❯</text>
+    <text class="mono" x="100" y="296" font-size="19" fill="#f1efe9" clip-path="url(#tc0)">building autonomous citrus drones with ROS 2</text>
+<text class="mono" x="100" y="296" font-size="19" fill="#f1efe9" clip-path="url(#tc1)">shipping AI agents that do the boring work</text>
+<text class="mono" x="100" y="296" font-size="19" fill="#f1efe9" clip-path="url(#tc2)">writing danlang, a tiny language for chat routing</text>
+<text class="mono" x="100" y="296" font-size="19" fill="#f1efe9" clip-path="url(#tc3)">turning ideas into SaaS with Next.js + Supabase</text>
+    <rect class="blink" x="102" y="279" width="10" height="21" rx="1.5" fill="#ff7a59"><animate attributeName="x" dur="18s" repeatCount="indefinite" calcMode="discrete" additive="sum" values="0.0;11.5;23.0;34.5;46.0;57.5;68.9;80.4;91.9;103.4;114.9;126.4;137.9;149.4;160.9;172.4;183.9;195.3;206.8;218.3;229.8;241.3;252.8;264.3;275.8;287.3;298.8;310.3;321.7;333.2;344.7;356.2;367.7;379.2;390.7;402.2;413.7;425.2;436.7;448.1;459.6;471.1;482.6;494.1;505.6;505.6;442.4;379.2;316.0;252.8;189.6;126.4;63.2;0.0;0.0" keyTimes="0.0000;0.0023;0.0045;0.0068;0.0091;0.0114;0.0136;0.0159;0.0182;0.0205;0.0227;0.0250;0.0273;0.0295;0.0318;0.0341;0.0364;0.0386;0.0409;0.0432;0.0455;0.0477;0.0500;0.0523;0.0545;0.0568;0.0591;0.0614;0.0636;0.0659;0.0682;0.0705;0.0727;0.0750;0.0773;0.0795;0.0818;0.0841;0.0864;0.0886;0.0909;0.0932;0.0955;0.0977;0.1000;0.2000;0.2035;0.2069;0.2104;0.2139;0.2174;0.2208;0.2243;0.2278;1.0000"/><animate attributeName="x" dur="18s" repeatCount="indefinite" calcMode="discrete" additive="sum" values="0.0;0.0;11.5;23.0;34.5;46.0;57.5;69.0;80.5;92.0;103.5;115.0;126.4;137.9;149.4;160.9;172.4;183.9;195.4;206.9;218.4;229.9;241.4;252.9;264.4;275.9;287.4;298.9;310.4;321.9;333.4;344.9;356.4;367.8;379.3;390.8;402.3;413.8;425.3;436.8;448.3;459.8;471.3;482.8;482.8;422.4;362.1;301.8;241.4;181.0;120.7;60.3;0.0;0.0" keyTimes="0.0000;0.2500;0.2524;0.2548;0.2571;0.2595;0.2619;0.2643;0.2667;0.2690;0.2714;0.2738;0.2762;0.2786;0.2810;0.2833;0.2857;0.2881;0.2905;0.2929;0.2952;0.2976;0.3000;0.3024;0.3048;0.3071;0.3095;0.3119;0.3143;0.3167;0.3190;0.3214;0.3238;0.3262;0.3286;0.3310;0.3333;0.3357;0.3381;0.3405;0.3429;0.3452;0.3476;0.3500;0.4500;0.4535;0.4569;0.4604;0.4639;0.4674;0.4708;0.4743;0.4778;1.0000"/><animate attributeName="x" dur="18s" repeatCount="indefinite" calcMode="discrete" additive="sum" values="0.0;0.0;11.5;23.0;34.4;45.9;57.4;68.9;80.4;91.9;103.3;114.8;126.3;137.8;149.3;160.7;172.2;183.7;195.2;206.7;218.2;229.6;241.1;252.6;264.1;275.6;287.0;298.5;310.0;321.5;333.0;344.4;355.9;367.4;378.9;390.4;401.9;413.3;424.8;436.3;447.8;459.3;470.7;482.2;493.7;505.2;516.7;528.2;539.6;551.1;562.6;562.6;492.3;422.0;351.6;281.3;211.0;140.7;70.3;0.0;0.0" keyTimes="0.0000;0.5000;0.5020;0.5041;0.5061;0.5082;0.5102;0.5122;0.5143;0.5163;0.5184;0.5204;0.5224;0.5245;0.5265;0.5286;0.5306;0.5327;0.5347;0.5367;0.5388;0.5408;0.5429;0.5449;0.5469;0.5490;0.5510;0.5531;0.5551;0.5571;0.5592;0.5612;0.5633;0.5653;0.5673;0.5694;0.5714;0.5735;0.5755;0.5776;0.5796;0.5816;0.5837;0.5857;0.5878;0.5898;0.5918;0.5939;0.5959;0.5980;0.6000;0.7000;0.7035;0.7069;0.7104;0.7139;0.7174;0.7208;0.7243;0.7278;1.0000"/><animate attributeName="x" dur="18s" repeatCount="indefinite" calcMode="discrete" additive="sum" values="0.0;0.0;11.5;23.0;34.5;45.9;57.4;68.9;80.4;91.9;103.4;114.9;126.3;137.8;149.3;160.8;172.3;183.8;195.2;206.7;218.2;229.7;241.2;252.7;264.2;275.6;287.1;298.6;310.1;321.6;333.1;344.6;356.0;367.5;379.0;390.5;402.0;413.5;424.9;436.4;447.9;459.4;470.9;482.4;493.9;505.3;516.8;528.3;539.8;539.8;472.3;404.8;337.4;269.9;202.4;134.9;67.5;0.0;0.0" keyTimes="0.0000;0.7500;0.7521;0.7543;0.7564;0.7585;0.7606;0.7628;0.7649;0.7670;0.7691;0.7713;0.7734;0.7755;0.7777;0.7798;0.7819;0.7840;0.7862;0.7883;0.7904;0.7926;0.7947;0.7968;0.7989;0.8011;0.8032;0.8053;0.8074;0.8096;0.8117;0.8138;0.8160;0.8181;0.8202;0.8223;0.8245;0.8266;0.8287;0.8309;0.8330;0.8351;0.8372;0.8394;0.8415;0.8436;0.8457;0.8479;0.8500;0.9500;0.9535;0.9569;0.9604;0.9639;0.9674;0.9708;0.9743;0.9778;1.0000"/></rect>
+  </g>
+  <text class="sans rise" x="72" y="334" font-size="16" fill="#9a98a6" style="animation-delay:.7s">Robotics · AI agents · Full-stack &amp; desktop apps</text>
+  <g class="rise" style="animation-delay:0.9s">
+    <rect x="72" y="356" width="186" height="34" rx="10" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
+    <text class="mono" x="87" y="378" font-size="13" fill="#f1efe9" fill-opacity="0.82">CS (Robotics) · NVSU</text>
+  </g>
+<g class="rise" style="animation-delay:1.02s">
+    <rect x="268" y="356" width="178.2" height="34" rx="10" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
+    <text class="mono" x="283" y="378" font-size="13" fill="#f1efe9" fill-opacity="0.82">Founder · JuanStack</text>
+  </g>
+<g class="rise" style="animation-delay:1.1400000000000001s">
+    <rect x="456.2" y="356" width="154.8" height="34" rx="10" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
+    <text class="mono" x="471.2" y="378" font-size="13" fill="#f1efe9" fill-opacity="0.82">106 public repos</text>
+  </g>
+<g class="rise" style="animation-delay:1.26s">
+    <rect x="621" y="356" width="131.39999999999998" height="34" rx="10" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
+    <text class="mono" x="636" y="378" font-size="13" fill="#f1efe9" fill-opacity="0.82">386 followers</text>
+  </g>
+  <rect x="0" y="458" width="1200" height="2" fill="url(#edge)" opacity="0.8"/>
+</g>
+</svg>
