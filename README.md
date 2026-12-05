@@ -38,3 +38,16 @@
 <p align="center">
   <img src="assets/tech.svg" width="100%" alt="Tech stack. Robotics and electronics: ROS, OpenCV, Arduino, ESP32, Raspberry Pi, C++, Python. AI and data: Claude, Gemini, PyTorch, TensorFlow, NumPy, pandas, scikit-learn. Web and backend: TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, FastAPI, Supabase, PostgreSQL. Desktop, mobile and ops: Rust, Tauri, Expo, Docker, Vercel, GitHub Actions, Git, Linux, pnpm, Discord." />
 </p>
+
+<p align="center">
+  <img src="assets/header-stats.svg" width="100%" alt="04 — By the numbers" />
+</p>
+
+<p align="center">
+  <img src="assets/stats.svg" width="49%" alt="GitHub stats: contributions, commits, pull requests, repos, stars and followers" />
+  <img src="assets/languages.svg" width="49%" alt="Most used languages by code size" />
+</p>
+
+<p align="center">
+  <img src="assets/skyline.svg" width="100%" alt="3D skyline of the last year of contributions with longest streak, current streak and best day" />
+</p>
