@@ -14,6 +14,7 @@ import { lab } from './lib/cards/lab.mjs';
 import { tech } from './lib/cards/tech.mjs';
 import { headers } from './lib/cards/headers.mjs';
 import { about } from './lib/cards/about.mjs';
+import { buttons, footer } from './lib/cards/contact.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'assets');
@@ -30,6 +31,8 @@ const cards = {
   'tech.svg': tech,
   'header-*': headers,
   'about.svg': about,
+  'button-*': buttons,
+  'footer.svg': footer,
 };
 
 const data = await loadProfile(login);

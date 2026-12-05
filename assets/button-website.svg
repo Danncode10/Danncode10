@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="285" height="72" viewBox="0 0 285 72" fill="none" role="img" aria-label="Website">
+<title>Website</title>
+<style>
+  .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  
+  .glint{animation:glint 5s ease-in-out infinite}
+  @keyframes glint{0%,75%{transform:translateX(-120px)}100%{transform:translateX(405px)}}
+</style>
+
+<defs>
+  <linearGradient id="bwebsite-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16161f"/><stop offset="1" stop-color="#101017"/></linearGradient>
+  <linearGradient id="bwebsite-g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="bwebsite-c"><rect width="285" height="72" rx="18"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="284" height="71" rx="18" fill="url(#bwebsite-bg)" stroke="#5eead4" stroke-opacity="0.35"/>
+<g clip-path="url(#bwebsite-c)"><rect class="glint" x="0" y="-10" width="70" height="92" fill="url(#bwebsite-g)" transform="skewX(-20)"/></g>
+<rect x="14" y="14" width="44" height="44" rx="13" fill="#5eead4" fill-opacity="0.13"/>
+<g transform="translate(25 25) scale(0.9166666666666666)" stroke="#5eead4" stroke-width="1.96" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></g>
+<text class="sans" x="72" y="33" font-size="15.5" font-weight="700" fill="#f1efe9">Website</text>
+<text class="mono" x="72" y="52" font-size="11" fill="#9a98a6">atty-juan-phi.vercel.app</text>
+<g transform="translate(251 28) scale(0.6666666666666666)" stroke="#5d5b6a" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 17L17 7M8 7h9v9"/></g>
+</svg>
