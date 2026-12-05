@@ -13,3 +13,20 @@
 <p align="center">
   <img src="assets/about.svg" width="100%" alt="whoami: Lester Dann Lopez, CS (Robotics) student at Nueva Vizcaya State University and founder of JuanStack. Specialties: AI, Robotics, Electronics and Software." />
 </p>
+
+<p align="center">
+  <img src="assets/header-projects.svg" width="100%" alt="02 — Things I have built" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Danncode10/danlang"><img src="assets/project-danlang.svg" width="49%" alt="danlang — a small language for chat routing" /></a>
+  <a href="https://github.com/Danncode10/autonomous-citrus-drone"><img src="assets/project-autonomous-citrus-drone.svg" width="49%" alt="autonomous-citrus-drone — drone-based citrus orchard monitoring" /></a>
+  <a href="https://github.com/Danncode10/Supabox"><img src="assets/project-Supabox.svg" width="49%" alt="Supabox — image labeling and YOLOv8 training workspace" /></a>
+  <a href="https://github.com/Danncode10/lumber-pos"><img src="assets/project-lumber-pos.svg" width="49%" alt="lumber-pos — lumber and hardware point of sale desktop app" /></a>
+  <a href="https://github.com/Danncode10/dann-notes"><img src="assets/project-dann-notes.svg" width="49%" alt="dann-notes — local-only floating notes app for macOS" /></a>
+  <a href="https://github.com/Danncode10/ros2-fundamentals-tutorial"><img src="assets/project-ros2-fundamentals-tutorial.svg" width="49%" alt="ros2-fundamentals-tutorial — beginner-friendly ROS 2 tutorial" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/lab.svg" width="100%" alt="In the lab: AttyJuan.ai, OpenClaw agents and DannFlow (private and client work)" />
+</p>
