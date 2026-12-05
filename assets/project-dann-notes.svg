@@ -47,6 +47,6 @@
 <circle cx="403.59999999999997" cy="173.5" r="5" fill="#3178c6"/><text class="mono" x="485.59999999999997" y="178" font-size="12" fill="#9a98a6" text-anchor="end">TypeScript</text>
 <text class="mono" x="558" y="178" font-size="12" fill="#9a98a6" text-anchor="end">0</text>
 <g transform="translate(531.8 166) scale(0.625)" stroke="#9a98a6" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="6" cy="5" r="2.3"/><circle cx="18" cy="5" r="2.3"/><circle cx="12" cy="19" r="2.3"/><path d="M6 7.3v1.2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7.3M12 11.5v5.2"/></g>
-<text class="mono" x="516.8" y="178" font-size="12" fill="#9a98a6" text-anchor="end">1</text>
+<text class="mono" x="516.8" y="178" font-size="12" fill="#9a98a6" text-anchor="end">2</text>
 <g transform="translate(490.59999999999997 166) scale(0.625)" stroke="#f5c26b" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></g>
 </svg>
