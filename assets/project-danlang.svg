@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="214" viewBox="0 0 590 214" fill="none" role="img" aria-label="danlang: A small language for chat routing: readable .dan rules decide each message, so the big LLM only answers when needed.">
+<title>danlang: A small language for chat routing: readable .dan rules decide each message, so the big LLM only answers when needed.</title>
+<style>
+  .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  
+  .sheen{animation:sheen 7s ease-in-out infinite}
+  @keyframes sheen{0%,70%{transform:translateX(-300px)}100%{transform:translateX(900px)}}
+</style>
+
+<defs>
+  <linearGradient id="pdanlang-bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#16161f"/><stop offset="1" stop-color="#101017"/>
+  </linearGradient>
+  <radialGradient id="pdanlang-glow" cx="0.15" cy="0" r="0.9">
+    <stop offset="0" stop-color="#ff7a59" stop-opacity="0.18"/><stop offset="1" stop-color="#ff7a59" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="pdanlang-edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff7a59" stop-opacity="0.55"/>
+    <stop offset="0.35" stop-color="#262633"/>
+    <stop offset="1" stop-color="#262633"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="589" height="213" rx="20" fill="url(#pdanlang-bg)"/>
+<rect x="0.5" y="0.5" width="589" height="213" rx="20" fill="url(#pdanlang-glow)"/>
+<rect x="0.5" y="0.5" width="589" height="213" rx="20" stroke="url(#pdanlang-edge)"/>
+<defs>
+  <clipPath id="pdanlang-c"><rect width="590" height="214" rx="20"/></clipPath>
+  <linearGradient id="pdanlang-s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#pdanlang-c)"><rect class="sheen" x="0" y="-40" width="180" height="300" fill="url(#pdanlang-s)" transform="skewX(-18)"/></g>
+<rect x="32" y="30" width="46" height="46" rx="13" fill="#ff7a59" fill-opacity="0.12" stroke="#ff7a59" stroke-opacity="0.3"/>
+<g transform="translate(42 40) scale(1.0833333333333333)" stroke="#ff7a59" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></g>
+<text class="sans" x="94" y="52" font-size="21" font-weight="700" letter-spacing="-0.3" fill="#f1efe9">danlang</text>
+<text class="mono" x="94" y="72" font-size="11.5" fill="#5d5b6a">Danncode10/danlang · updated 20 days ago</text>
+<circle cx="542" cy="53" r="16" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
+<g transform="translate(534 45) scale(0.6666666666666666)" stroke="#9a98a6" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 17L17 7M8 7h9v9"/></g>
+<text class="sans" x="32" y="112" font-size="14.5" fill="#9a98a6">A small language for chat routing: readable .dan rules decide</text>
+<text class="sans" x="32" y="134" font-size="14.5" fill="#9a98a6">each message, so the big LLM only answers when needed.</text>
+<rect x="32" y="160" width="91" height="26" rx="8" fill="#ff7a59" fill-opacity="0.1" stroke="#ff7a59" stroke-opacity="0.28"/>
+    <text class="mono" x="43" y="177.5" font-size="11.5" fill="#ff7a59">TypeScript</text>
+<rect x="131" y="160" width="42.7" height="26" rx="8" fill="#ff7a59" fill-opacity="0.1" stroke="#ff7a59" stroke-opacity="0.28"/>
+    <text class="mono" x="142" y="177.5" font-size="11.5" fill="#ff7a59">DSL</text>
+<rect x="181.7" y="160" width="97.89999999999999" height="26" rx="8" fill="#ff7a59" fill-opacity="0.1" stroke="#ff7a59" stroke-opacity="0.28"/>
+    <text class="mono" x="192.7" y="177.5" font-size="11.5" fill="#ff7a59">LLM routing</text>
+<circle cx="407.59999999999997" cy="173.5" r="5" fill="#3178c6"/><text class="mono" x="485.59999999999997" y="178" font-size="12" fill="#9a98a6" text-anchor="end">TypeScript</text>
+<text class="mono" x="558" y="178" font-size="12" fill="#9a98a6" text-anchor="end">0</text>
+<g transform="translate(531.8 166) scale(0.625)" stroke="#9a98a6" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="6" cy="5" r="2.3"/><circle cx="18" cy="5" r="2.3"/><circle cx="12" cy="19" r="2.3"/><path d="M6 7.3v1.2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7.3M12 11.5v5.2"/></g>
+<text class="mono" x="516.8" y="178" font-size="12" fill="#9a98a6" text-anchor="end">2</text>
+<g transform="translate(490.59999999999997 166) scale(0.625)" stroke="#f5c26b" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></g>
+</svg>

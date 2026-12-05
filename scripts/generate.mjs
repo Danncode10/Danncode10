@@ -9,6 +9,7 @@ import { hero } from './lib/cards/hero.mjs';
 import { stats } from './lib/cards/stats.mjs';
 import { languages } from './lib/cards/languages.mjs';
 import { skyline } from './lib/cards/skyline.mjs';
+import { projects } from './lib/cards/projects.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'assets');
@@ -19,11 +20,17 @@ const cards = {
   'stats.svg': stats,
   'languages.svg': languages,
   'skyline.svg': skyline,
+  // Builders under a key ending in '*' return { file: svg } for several files.
+  'project-*': projects,
 };
 
 const data = await loadProfile(login);
 await mkdir(OUT, { recursive: true });
 for (const [file, build] of Object.entries(cards)) {
-  await writeFile(join(OUT, file), build(data));
-  console.log(`wrote assets/${file}`);
+  const result = build(data);
+  const files = file.endsWith('*') ? result : { [file]: result };
+  for (const [name, content] of Object.entries(files)) {
+    await writeFile(join(OUT, name), content);
+    console.log(`wrote assets/${name}`);
+  }
 }

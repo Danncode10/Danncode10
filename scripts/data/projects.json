@@ -1,0 +1,16 @@
+{
+  "featured": [
+    { "repo": "danlang", "icon": "code", "accent": "#ff7a59", "tags": ["TypeScript", "DSL", "LLM routing"],
+      "blurb": "A small language for chat routing: readable .dan rules decide each message, so the big LLM only answers when needed." },
+    { "repo": "autonomous-citrus-drone", "icon": "drone", "accent": "#5eead4", "tags": ["ROS 2", "Gazebo", "Computer vision"] },
+    { "repo": "Supabox", "icon": "box", "accent": "#a78bfa", "tags": ["YOLOv8", "Next.js", "Supabase"] },
+    { "repo": "lumber-pos", "icon": "cart", "accent": "#f5c26b", "tags": ["Rust", "Tauri", "Desktop"] },
+    { "repo": "dann-notes", "icon": "note", "accent": "#ffb38a", "tags": ["Tauri", "macOS", "Markdown"] },
+    { "repo": "ros2-fundamentals-tutorial", "icon": "book", "accent": "#60a5fa", "tags": ["ROS 2", "Robotics", "Tutorial"] }
+  ],
+  "lab": [
+    { "name": "AttyJuan.ai", "line": "AI case management for Filipino lawyers", "accent": "#ff7a59" },
+    { "name": "OpenClaw agents", "line": "Autonomous Discord bots for clients", "accent": "#5eead4" },
+    { "name": "DannFlow", "line": "AI-first Next.js + Supabase boilerplate", "accent": "#f5c26b" }
+  ]
+}

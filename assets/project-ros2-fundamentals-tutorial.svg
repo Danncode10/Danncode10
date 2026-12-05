@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="214" viewBox="0 0 590 214" fill="none" role="img" aria-label="ros2-fundamentals-tutorial: A beginner-friendly ROS 2 tutorial covering workspaces, nodes, topics, services, interfaces, parameters, launch files, and debugging.">
+<title>ros2-fundamentals-tutorial: A beginner-friendly ROS 2 tutorial covering workspaces, nodes, topics, services, interfaces, parameters, launch files, and debugging.</title>
+<style>
+  .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  
+  .sheen{animation:sheen 7s ease-in-out infinite}
+  @keyframes sheen{0%,70%{transform:translateX(-300px)}100%{transform:translateX(900px)}}
+</style>
+
+<defs>
+  <linearGradient id="pros2fundamentalstutorial-bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#16161f"/><stop offset="1" stop-color="#101017"/>
+  </linearGradient>
+  <radialGradient id="pros2fundamentalstutorial-glow" cx="0.15" cy="0" r="0.9">
+    <stop offset="0" stop-color="#60a5fa" stop-opacity="0.18"/><stop offset="1" stop-color="#60a5fa" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="pros2fundamentalstutorial-edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#60a5fa" stop-opacity="0.55"/>
+    <stop offset="0.35" stop-color="#262633"/>
+    <stop offset="1" stop-color="#262633"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="589" height="213" rx="20" fill="url(#pros2fundamentalstutorial-bg)"/>
+<rect x="0.5" y="0.5" width="589" height="213" rx="20" fill="url(#pros2fundamentalstutorial-glow)"/>
+<rect x="0.5" y="0.5" width="589" height="213" rx="20" stroke="url(#pros2fundamentalstutorial-edge)"/>
+<defs>
+  <clipPath id="pros2fundamentalstutorial-c"><rect width="590" height="214" rx="20"/></clipPath>
+  <linearGradient id="pros2fundamentalstutorial-s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#pros2fundamentalstutorial-c)"><rect class="sheen" x="0" y="-40" width="180" height="300" fill="url(#pros2fundamentalstutorial-s)" transform="skewX(-18)"/></g>
+<rect x="32" y="30" width="46" height="46" rx="13" fill="#60a5fa" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.3"/>
+<g transform="translate(42 40) scale(1.0833333333333333)" stroke="#60a5fa" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2.5 4.5h6a3.5 3.5 0 0 1 3.5 3.5v12a2.6 2.6 0 0 0-2.6-2.6H2.5zM21.5 4.5h-6A3.5 3.5 0 0 0 12 8v12a2.6 2.6 0 0 1 2.6-2.6h6.9z"/></g>
+<text class="sans" x="94" y="52" font-size="21" font-weight="700" letter-spacing="-0.3" fill="#f1efe9">ros2-fundamentals-tutorial</text>
+<text class="mono" x="94" y="72" font-size="11.5" fill="#5d5b6a">Danncode10/ros2-fundamentals-tutorial · updated 2 mo ago</text>
+<circle cx="542" cy="53" r="16" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
+<g transform="translate(534 45) scale(0.6666666666666666)" stroke="#9a98a6" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 17L17 7M8 7h9v9"/></g>
+<text class="sans" x="32" y="112" font-size="14.5" fill="#9a98a6">A beginner-friendly ROS 2 tutorial covering workspaces, nodes,</text>
+<text class="sans" x="32" y="134" font-size="14.5" fill="#9a98a6">topics, services, interfaces, parameters, launch files…</text>
+<rect x="32" y="160" width="56.5" height="26" rx="8" fill="#60a5fa" fill-opacity="0.1" stroke="#60a5fa" stroke-opacity="0.28"/>
+    <text class="mono" x="43" y="177.5" font-size="11.5" fill="#60a5fa">ROS 2</text>
+<rect x="96.5" y="160" width="77.19999999999999" height="26" rx="8" fill="#60a5fa" fill-opacity="0.1" stroke="#60a5fa" stroke-opacity="0.28"/>
+    <text class="mono" x="107.5" y="177.5" font-size="11.5" fill="#60a5fa">Robotics</text>
+<rect x="181.7" y="160" width="77.19999999999999" height="26" rx="8" fill="#60a5fa" fill-opacity="0.1" stroke="#60a5fa" stroke-opacity="0.28"/>
+    <text class="mono" x="192.7" y="177.5" font-size="11.5" fill="#60a5fa">Tutorial</text>
+
+<text class="mono" x="558" y="178" font-size="12" fill="#9a98a6" text-anchor="end">0</text>
+<g transform="translate(531.8 166) scale(0.625)" stroke="#9a98a6" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="6" cy="5" r="2.3"/><circle cx="18" cy="5" r="2.3"/><circle cx="12" cy="19" r="2.3"/><path d="M6 7.3v1.2a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V7.3M12 11.5v5.2"/></g>
+<text class="mono" x="516.8" y="178" font-size="12" fill="#9a98a6" text-anchor="end">0</text>
+<g transform="translate(490.59999999999997 166) scale(0.625)" stroke="#f5c26b" stroke-width="2.88" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></g>
+</svg>
