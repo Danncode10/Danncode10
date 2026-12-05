@@ -30,3 +30,11 @@
 <p align="center">
   <img src="assets/lab.svg" width="100%" alt="In the lab: AttyJuan.ai, OpenClaw agents and DannFlow (private and client work)" />
 </p>
+
+<p align="center">
+  <img src="assets/header-stack.svg" width="100%" alt="03 — Tech stack" />
+</p>
+
+<p align="center">
+  <img src="assets/tech.svg" width="100%" alt="Tech stack. Robotics and electronics: ROS, OpenCV, Arduino, ESP32, Raspberry Pi, C++, Python. AI and data: Claude, Gemini, PyTorch, TensorFlow, NumPy, pandas, scikit-learn. Web and backend: TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, FastAPI, Supabase, PostgreSQL. Desktop, mobile and ops: Rust, Tauri, Expo, Docker, Vercel, GitHub Actions, Git, Linux, pnpm, Discord." />
+</p>
