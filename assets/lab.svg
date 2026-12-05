@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" fill="none" role="img" aria-label="Private and client projects">
+<title>Private and client projects</title>
+<style>
+  .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  
+  .load{animation:load 2.8s cubic-bezier(.6,0,.4,1) infinite}
+  @keyframes load{0%{transform:translateX(0)}50%{transform:translateX(216px)}100%{transform:translateX(0)}}
+  .dot{animation:dot 1.4s ease-in-out infinite}
+  @keyframes dot{50%{opacity:.25}}
+</style>
+
+<defs>
+  <linearGradient id="lab-bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#16161f"/><stop offset="1" stop-color="#101017"/>
+  </linearGradient>
+  <radialGradient id="lab-glow" cx="0.15" cy="0" r="0.9">
+    <stop offset="0" stop-color="#5eead4" stop-opacity="0.18"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="lab-edge" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5eead4" stop-opacity="0.55"/>
+    <stop offset="0.35" stop-color="#262633"/>
+    <stop offset="1" stop-color="#262633"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="1199" height="199" rx="20" fill="url(#lab-bg)"/>
+<rect x="0.5" y="0.5" width="1199" height="199" rx="20" fill="url(#lab-glow)"/>
+<rect x="0.5" y="0.5" width="1199" height="199" rx="20" stroke="url(#lab-edge)"/>
+<text class="sans" x="32" y="48" font-size="20" font-weight="700" fill="#f1efe9">In the lab</text>
+<circle class="dot" cx="148" cy="42" r="4" fill="#5eead4"/>
+<text class="mono" x="160" y="47" font-size="11.5" fill="#5eead4">BUILDING</text>
+<text class="mono" x="32" y="68" font-size="11.5" fill="#9a98a6">private &amp; client work · ask me for a demo</text>
+<g>
+    <rect x="32" y="84" width="368" height="88" rx="16" fill="#ff7a59" fill-opacity="0.05" stroke="#ff7a59" stroke-opacity="0.22"/>
+    <rect x="50" y="104" width="40" height="40" rx="12" fill="#ff7a59" fill-opacity="0.12"/>
+    <g transform="translate(60 114) scale(0.8333333333333334)" stroke="#ff7a59" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="4" y="10.5" width="16" height="10.5" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></g>
+    <text class="sans" x="106" y="122" font-size="17" font-weight="700" fill="#f1efe9">AttyJuan.ai</text>
+    <text class="sans" x="106" y="144" font-size="13.5" fill="#9a98a6">AI case management for Filipino lawyers</text>
+    <rect x="50" y="158" width="332" height="2" rx="1" fill="#f1efe9" fill-opacity="0.06"/>
+    <rect class="load" x="50" y="158" width="116.19999999999999" height="2" rx="1" fill="#ff7a59" style="animation-delay:-0s"/>
+  </g>
+<g>
+    <rect x="416" y="84" width="368" height="88" rx="16" fill="#5eead4" fill-opacity="0.05" stroke="#5eead4" stroke-opacity="0.22"/>
+    <rect x="434" y="104" width="40" height="40" rx="12" fill="#5eead4" fill-opacity="0.12"/>
+    <g transform="translate(444 114) scale(0.8333333333333334)" stroke="#5eead4" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="4" y="10.5" width="16" height="10.5" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></g>
+    <text class="sans" x="490" y="122" font-size="17" font-weight="700" fill="#f1efe9">OpenClaw agents</text>
+    <text class="sans" x="490" y="144" font-size="13.5" fill="#9a98a6">Autonomous Discord bots for clients</text>
+    <rect x="434" y="158" width="332" height="2" rx="1" fill="#f1efe9" fill-opacity="0.06"/>
+    <rect class="load" x="434" y="158" width="116.19999999999999" height="2" rx="1" fill="#5eead4" style="animation-delay:-0.9s"/>
+  </g>
+<g>
+    <rect x="800" y="84" width="368" height="88" rx="16" fill="#f5c26b" fill-opacity="0.05" stroke="#f5c26b" stroke-opacity="0.22"/>
+    <rect x="818" y="104" width="40" height="40" rx="12" fill="#f5c26b" fill-opacity="0.12"/>
+    <g transform="translate(828 114) scale(0.8333333333333334)" stroke="#f5c26b" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="4" y="10.5" width="16" height="10.5" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></g>
+    <text class="sans" x="874" y="122" font-size="17" font-weight="700" fill="#f1efe9">DannFlow</text>
+    <text class="sans" x="874" y="144" font-size="13.5" fill="#9a98a6">AI-first Next.js + Supabase boilerplate</text>
+    <rect x="818" y="158" width="332" height="2" rx="1" fill="#f1efe9" fill-opacity="0.06"/>
+    <rect class="load" x="818" y="158" width="116.19999999999999" height="2" rx="1" fill="#f5c26b" style="animation-delay:-1.8s"/>
+  </g>
+</svg>
