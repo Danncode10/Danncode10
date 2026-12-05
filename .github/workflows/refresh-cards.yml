@@ -27,7 +27,8 @@ jobs:
       - name: Draw cards from live GitHub data
         run: node scripts/generate.mjs ${{ github.repository_owner }}
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional PROFILE_TOKEN (read-only PAT) also counts private-repo PRs.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
       - name: Commit changed cards
         run: |
           if git diff --quiet -- assets; then
