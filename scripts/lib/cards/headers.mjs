@@ -36,7 +36,7 @@ function launch(s) {
 }
 
 function orchard(s) {
-  const trees = [770, 860, 1080, 1170]
+  const trees = [760, 850, 1070, 1150]
     .map((x, i) => {
       const fruit = [[-8, -4], [6, -10], [9, 2], [-2, 6]]
         .map(([dx, dy]) => `<circle cx="${x + dx}" cy="${GROUND - 30 + dy}" r="2.6" fill="${C.gold}"/>`)
@@ -123,7 +123,7 @@ export function header(s) {
   .lock{animation:lock 2.4s ease-in-out infinite}@keyframes lock{50%{opacity:.35}}
   .blinkv{animation:tw 2.2s steps(2) infinite}
   .appr{animation:appr 1.2s steps(1) infinite}@keyframes appr{50%{opacity:.15}}
-  .descend{animation:descend 5s cubic-bezier(.45,0,.3,1) infinite}@keyframes descend{0%{transform:translateY(-40px)}55%,85%{transform:translateY(34px)}100%{transform:translateY(-40px)}}
+  .descend{animation:descend 5s cubic-bezier(.45,0,.3,1) infinite}@keyframes descend{0%{transform:translateY(-14px)}55%,85%{transform:translateY(36px)}100%{transform:translateY(-14px)}}
   .shadow{animation:shadow 5s cubic-bezier(.45,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}@keyframes shadow{0%,100%{transform:scale(.5);opacity:.25}55%,85%{transform:scale(1);opacity:.6}}
   .dash{stroke-dasharray:3 7;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-20}}`;
 
