@@ -6,6 +6,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadProfile } from './lib/github.mjs';
 import { hero } from './lib/cards/hero.mjs';
+import { stats } from './lib/cards/stats.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'assets');
@@ -13,6 +14,7 @@ const login = process.argv[2] || 'Danncode10';
 
 const cards = {
   'hero.svg': hero,
+  'stats.svg': stats,
 };
 
 const data = await loadProfile(login);
