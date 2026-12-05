@@ -8,6 +8,7 @@ import { loadProfile } from './lib/github.mjs';
 import { hero } from './lib/cards/hero.mjs';
 import { stats } from './lib/cards/stats.mjs';
 import { languages } from './lib/cards/languages.mjs';
+import { skyline } from './lib/cards/skyline.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'assets');
@@ -17,6 +18,7 @@ const cards = {
   'hero.svg': hero,
   'stats.svg': stats,
   'languages.svg': languages,
+  'skyline.svg': skyline,
 };
 
 const data = await loadProfile(login);
