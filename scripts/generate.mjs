@@ -12,6 +12,7 @@ import { skyline } from './lib/cards/skyline.mjs';
 import { projects } from './lib/cards/projects.mjs';
 import { lab } from './lib/cards/lab.mjs';
 import { tech } from './lib/cards/tech.mjs';
+import { headers } from './lib/cards/headers.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'assets');
@@ -26,6 +27,7 @@ const cards = {
   'project-*': projects,
   'lab.svg': lab,
   'tech.svg': tech,
+  'header-*': headers,
 };
 
 const data = await loadProfile(login);

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none" role="img" aria-label="03 Tech stack">
+<title>03 Tech stack</title>
+<style>
+  .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  
+  .dr-prop{animation:dr-spin .16s linear infinite}
+  .dr-prop.ccw{animation-direction:reverse}
+  @keyframes dr-spin{to{transform:rotate(360deg)}}
+  .dr-hover{animation:dr-hover 3.2s ease-in-out infinite}
+  @keyframes dr-hover{50%{transform:translateY(-7px) rotate(-1.2deg)}}
+  .dr-led{animation:dr-led 1.2s steps(1) infinite}
+  .dr-led.b{animation-delay:.6s}
+  @keyframes dr-led{50%{opacity:.15}}
+  .dr-lens{animation:dr-lens 2.4s ease-in-out infinite}
+  @keyframes dr-lens{50%{opacity:.45}}
+  .tw{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}
+  .spd{animation:spd .9s linear infinite}@keyframes spd{from{transform:translateY(-30px);opacity:0}50%{opacity:1}to{transform:translateY(20px);opacity:0}}
+  .sweep{animation:sweep 4s ease-in-out infinite}@keyframes sweep{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(18deg)}}
+  .det{opacity:0;animation:det 3s ease-out infinite}@keyframes det{0%{opacity:0}10%,60%{opacity:1}80%,100%{opacity:0}}
+  .pkt{stroke-dasharray:14 400;animation:pkt 2.4s linear infinite}@keyframes pkt{from{stroke-dashoffset:14}to{stroke-dashoffset:-400}}
+  .sig{opacity:0;animation:sig 1.5s ease-out infinite}@keyframes sig{0%{opacity:0}30%{opacity:.9}100%{opacity:0}}
+  .wave{animation:wave 3s linear infinite}@keyframes wave{to{transform:translateX(-132px)}}
+  .lock{animation:lock 2.4s ease-in-out infinite}@keyframes lock{50%{opacity:.35}}
+  .blinkv{animation:tw 2.2s steps(2) infinite}
+  .appr{animation:appr 1.2s steps(1) infinite}@keyframes appr{50%{opacity:.15}}
+  .descend{animation:descend 5s cubic-bezier(.45,0,.3,1) infinite}@keyframes descend{0%{transform:translateY(-40px)}55%,85%{transform:translateY(34px)}100%{transform:translateY(-40px)}}
+  .shadow{animation:shadow 5s cubic-bezier(.45,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}@keyframes shadow{0%,100%{transform:scale(.5);opacity:.25}55%,85%{transform:scale(1);opacity:.6}}
+  .dash{stroke-dasharray:3 7;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-20}}
+</style>
+
+<defs>
+  <clipPath id="clip"><rect width="1200" height="180" rx="24"/></clipPath>
+  <clipPath id="waveClip"><rect x="0" y="-20" width="540" height="40"/></clipPath>
+  <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5eead4" stop-opacity="0.45"/><stop offset="1" stop-color="#5eead4" stop-opacity="0.04"/></linearGradient>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a0a0f"/><stop offset="0.45" stop-color="#0a0a0f" stop-opacity="0.92"/><stop offset="0.6" stop-color="#0a0a0f" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glow" cx="0.8" cy="0.4" r="0.5"><stop offset="0" stop-color="#ff7a59" stop-opacity="0.12"/><stop offset="1" stop-color="#ff7a59" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity="0.06"/></pattern>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="180" fill="#0a0a0f"/>
+  <rect width="1200" height="180" fill="url(#dots)"/>
+  <rect width="1200" height="180" fill="url(#glow)"/>
+  
+  <path d="M 620 128 H 760 L 780 108 H 880 L 900 128 H 1000" stroke="#f5c26b" stroke-opacity="0.22" stroke-width="2" fill="none"/><path d="M 640 148 H 820 L 840 128 H 860" stroke="#f5c26b" stroke-opacity="0.22" stroke-width="2" fill="none"/><path d="M 1000 128 H 1060 L 1080 148 H 1200" stroke="#f5c26b" stroke-opacity="0.22" stroke-width="2" fill="none"/><path d="M 1080 108 H 1200" stroke="#f5c26b" stroke-opacity="0.22" stroke-width="2" fill="none"/><path d="M 700 168 L 720 148 H 760" stroke="#f5c26b" stroke-opacity="0.22" stroke-width="2" fill="none"/><path class="pkt" d="M 620 128 H 760 L 780 108 H 880 L 900 128 H 1000" stroke="#f5c26b" stroke-width="2.4" fill="none" stroke-linecap="round" style="animation-delay:-0s"/><path class="pkt" d="M 640 148 H 820 L 840 128 H 860" stroke="#f5c26b" stroke-width="2.4" fill="none" stroke-linecap="round" style="animation-delay:-0.7s"/><path class="pkt" d="M 1000 128 H 1060 L 1080 148 H 1200" stroke="#f5c26b" stroke-width="2.4" fill="none" stroke-linecap="round" style="animation-delay:-1.4s"/><path class="pkt" d="M 1080 108 H 1200" stroke="#f5c26b" stroke-width="2.4" fill="none" stroke-linecap="round" style="animation-delay:-2.0999999999999996s"/><path class="pkt" d="M 700 168 L 720 148 H 760" stroke="#f5c26b" stroke-width="2.4" fill="none" stroke-linecap="round" style="animation-delay:-2.8s"/><circle cx="760" cy="128" r="4" fill="#0a0a0f" stroke="#f5c26b" stroke-opacity="0.6" stroke-width="1.5"/><circle cx="880" cy="108" r="4" fill="#0a0a0f" stroke="#f5c26b" stroke-opacity="0.6" stroke-width="1.5"/><circle cx="1000" cy="128" r="4" fill="#0a0a0f" stroke="#f5c26b" stroke-opacity="0.6" stroke-width="1.5"/><circle cx="1060" cy="128" r="4" fill="#0a0a0f" stroke="#f5c26b" stroke-opacity="0.6" stroke-width="1.5"/><circle cx="820" cy="148" r="4" fill="#0a0a0f" stroke="#f5c26b" stroke-opacity="0.6" stroke-width="1.5"/><circle cx="1080" cy="108" r="4" fill="#0a0a0f" stroke="#f5c26b" stroke-opacity="0.6" stroke-width="1.5"/><rect x="1106" y="127" width="3" height="5" fill="#8a8a96"/><rect x="1106" y="156" width="3" height="5" fill="#8a8a96"/><rect x="1116" y="127" width="3" height="5" fill="#8a8a96"/><rect x="1116" y="156" width="3" height="5" fill="#8a8a96"/><rect x="1126" y="127" width="3" height="5" fill="#8a8a96"/><rect x="1126" y="156" width="3" height="5" fill="#8a8a96"/><rect x="1136" y="127" width="3" height="5" fill="#8a8a96"/><rect x="1136" y="156" width="3" height="5" fill="#8a8a96"/><rect x="1146" y="127" width="3" height="5" fill="#8a8a96"/><rect x="1146" y="156" width="3" height="5" fill="#8a8a96"/><rect x="1156" y="127" width="3" height="5" fill="#8a8a96"/><rect x="1156" y="156" width="3" height="5" fill="#8a8a96"/><rect x="1166" y="127" width="3" height="5" fill="#8a8a96"/><rect x="1166" y="156" width="3" height="5" fill="#8a8a96"/><rect x="1100" y="132" width="70" height="24" rx="3" fill="#1c1b25" stroke="#3b3a48"/><text class="mono" x="1135" y="148" font-size="9.5" fill="#9a98a6" text-anchor="middle">ESP32</text><rect x="656" y="93" width="3" height="5" fill="#8a8a96"/><rect x="656" y="122" width="3" height="5" fill="#8a8a96"/><rect x="666" y="93" width="3" height="5" fill="#8a8a96"/><rect x="666" y="122" width="3" height="5" fill="#8a8a96"/><rect x="676" y="93" width="3" height="5" fill="#8a8a96"/><rect x="676" y="122" width="3" height="5" fill="#8a8a96"/><rect x="686" y="93" width="3" height="5" fill="#8a8a96"/><rect x="686" y="122" width="3" height="5" fill="#8a8a96"/><rect x="696" y="93" width="3" height="5" fill="#8a8a96"/><rect x="696" y="122" width="3" height="5" fill="#8a8a96"/><rect x="650" y="98" width="50" height="24" rx="3" fill="#1c1b25" stroke="#3b3a48"/><text class="mono" x="675" y="114" font-size="9.5" fill="#9a98a6" text-anchor="middle">IMU</text>
+  <path class="dash" d="M 930 0 C 930 30, 930 20, 930 42" stroke="#ff7a59" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+  <path class="dash" d="M 930 92 C 930 140, 980 150, 980 180" stroke="#ff7a59" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+  
+  <path class="sig" d="M -16 0 Q 0 10 16 0" transform="translate(930 98) scale(1)" stroke="#5eead4" stroke-width="1.6" fill="none" style="animation-delay:0s"/><path class="sig" d="M -16 0 Q 0 10 16 0" transform="translate(930 110) scale(1.5)" stroke="#5eead4" stroke-width="1.6" fill="none" style="animation-delay:0.3s"/><path class="sig" d="M -16 0 Q 0 10 16 0" transform="translate(930 122) scale(2)" stroke="#5eead4" stroke-width="1.6" fill="none" style="animation-delay:0.6s"/>
+  <g class=""><defs>
+  <linearGradient id="dstack-shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55546a"/><stop offset="0.55" stop-color="#2c2b38"/><stop offset="1" stop-color="#1b1a24"/></linearGradient>
+  <linearGradient id="dstack-arm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4958"/><stop offset="1" stop-color="#22212c"/></linearGradient>
+  <linearGradient id="dstack-metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a2935"/><stop offset="0.5" stop-color="#5a596a"/><stop offset="1" stop-color="#22212c"/></linearGradient>
+  <radialGradient id="dstack-lens" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#d9fff8"/><stop offset="0.4" stop-color="#5eead4"/><stop offset="1" stop-color="#0b3b36"/></radialGradient>
+</defs>
+<g transform="translate(930 62) scale(0.62)">
+  <g class="dr-hover">
+    <path d="M -18 -6 L -60 -20" stroke="url(#dstack-arm)" stroke-width="5" stroke-linecap="round"/><path d="M 18 -6 L 60 -20" stroke="url(#dstack-arm)" stroke-width="5" stroke-linecap="round"/>
+    <g>
+    <ellipse cx="-60" cy="-29.176470588235293" rx="26" ry="6.76" fill="#f1efe9" fill-opacity="0.05" stroke="#f1efe9" stroke-opacity="0.16"/>
+    <rect x="-64.58823529411765" y="-29.176470588235293" width="9.176470588235293" height="10.705882352941176" rx="2.2941176470588234" fill="url(#dstack-metal)"/>
+    <ellipse cx="-60" cy="-29.176470588235293" rx="4.588235294117647" ry="1.6823529411764706" fill="#6b6a7a"/>
+    <g transform="translate(-60 -29.176470588235293) scale(1 0.26)"><g class="dr-prop " style="animation-delay:-0s">
+      <path d="M -26 -2.6 Q 0 -6 26 -2.6 L 26 2.6 Q 0 6 -26 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(0)"/>
+    </g></g>
+    <g transform="translate(-60 -29.176470588235293) scale(1 0.26)"><g class="dr-prop " style="animation-delay:-0.1s">
+      <path d="M -26 -2.6 Q 0 -6 26 -2.6 L 26 2.6 Q 0 6 -26 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(90)"/>
+    </g></g>
+  </g><g>
+    <ellipse cx="60" cy="-29.176470588235293" rx="26" ry="6.76" fill="#f1efe9" fill-opacity="0.05" stroke="#f1efe9" stroke-opacity="0.16"/>
+    <rect x="55.411764705882355" y="-29.176470588235293" width="9.176470588235293" height="10.705882352941176" rx="2.2941176470588234" fill="url(#dstack-metal)"/>
+    <ellipse cx="60" cy="-29.176470588235293" rx="4.588235294117647" ry="1.6823529411764706" fill="#6b6a7a"/>
+    <g transform="translate(60 -29.176470588235293) scale(1 0.26)"><g class="dr-prop ccw" style="animation-delay:-0s">
+      <path d="M -26 -2.6 Q 0 -6 26 -2.6 L 26 2.6 Q 0 6 -26 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(0)"/>
+    </g></g>
+    <g transform="translate(60 -29.176470588235293) scale(1 0.26)"><g class="dr-prop ccw" style="animation-delay:-0.1s">
+      <path d="M -26 -2.6 Q 0 -6 26 -2.6 L 26 2.6 Q 0 6 -26 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(90)"/>
+    </g></g>
+  </g>
+    <!-- body shell -->
+    <path d="M -34 -4 Q -30 -20 0 -22 Q 30 -20 34 -4 L 30 10 Q 0 18 -30 10 Z" fill="url(#dstack-shell)" stroke="#6d6c80" stroke-opacity="0.6"/>
+    <path d="M -24 -10 Q 0 -19 24 -10" stroke="#fff" stroke-opacity="0.25" stroke-width="1.5" fill="none"/>
+    <path d="M -30 6 Q 0 13 30 6" stroke="#ff7a59" stroke-width="2.2" fill="none"/>
+    <path d="M -18 4 L -80 8" stroke="url(#dstack-arm)" stroke-width="7" stroke-linecap="round"/><path d="M 18 4 L 80 8" stroke="url(#dstack-arm)" stroke-width="7" stroke-linecap="round"/>
+    <!-- gimbal camera -->
+    <rect x="-9" y="12" width="18" height="6" rx="2" fill="#24232e"/>
+    <circle cx="0" cy="24" r="9" fill="#1d1c26" stroke="#55546a"/>
+    <circle class="dr-lens" cx="0" cy="24" r="4.6" fill="url(#dstack-lens)"/>
+    <g>
+    <ellipse cx="-80" cy="-4" rx="34" ry="8.84" fill="#f1efe9" fill-opacity="0.05" stroke="#f1efe9" stroke-opacity="0.16"/>
+    <rect x="-86" y="-4" width="12" height="14" rx="3" fill="url(#dstack-metal)"/>
+    <ellipse cx="-80" cy="-4" rx="6" ry="2.2" fill="#6b6a7a"/>
+    <g transform="translate(-80 -4) scale(1 0.26)"><g class="dr-prop " style="animation-delay:-0s">
+      <path d="M -34 -2.6 Q 0 -6 34 -2.6 L 34 2.6 Q 0 6 -34 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(0)"/>
+    </g></g>
+    <g transform="translate(-80 -4) scale(1 0.26)"><g class="dr-prop " style="animation-delay:-0.1s">
+      <path d="M -34 -2.6 Q 0 -6 34 -2.6 L 34 2.6 Q 0 6 -34 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(90)"/>
+    </g></g>
+  </g><g>
+    <ellipse cx="80" cy="-4" rx="34" ry="8.84" fill="#f1efe9" fill-opacity="0.05" stroke="#f1efe9" stroke-opacity="0.16"/>
+    <rect x="74" y="-4" width="12" height="14" rx="3" fill="url(#dstack-metal)"/>
+    <ellipse cx="80" cy="-4" rx="6" ry="2.2" fill="#6b6a7a"/>
+    <g transform="translate(80 -4) scale(1 0.26)"><g class="dr-prop ccw" style="animation-delay:-0s">
+      <path d="M -34 -2.6 Q 0 -6 34 -2.6 L 34 2.6 Q 0 6 -34 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(0)"/>
+    </g></g>
+    <g transform="translate(80 -4) scale(1 0.26)"><g class="dr-prop ccw" style="animation-delay:-0.1s">
+      <path d="M -34 -2.6 Q 0 -6 34 -2.6 L 34 2.6 Q 0 6 -34 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(90)"/>
+    </g></g>
+  </g>
+    <!-- nav lights -->
+    <circle class="dr-led" cx="-80" cy="12" r="2.6" fill="#ff5d5d"/>
+    <circle class="dr-led b" cx="80" cy="12" r="2.6" fill="#4ade80"/>
+    <circle class="dr-led" cx="0" cy="-22" r="2" fill="#f5c26b"/>
+  </g>
+</g></g>
+  
+  <rect width="1200" height="180" fill="url(#fade)"/>
+  <text class="mono" x="48" y="62" font-size="14" font-weight="700" fill="#ff7a59">03<tspan fill="#5d5b6a" font-weight="400"> / 05</tspan></text>
+  <text class="sans" x="46" y="108" font-size="38" font-weight="800" letter-spacing="-1" fill="#f1efe9">Tech stack</text>
+  <text class="mono" x="48" y="138" font-size="13" fill="#9a98a6">hardware, AI and software in one toolbox</text>
+  <g transform="translate(841.0 8)">
+    <rect width="178" height="20" rx="6" fill="#16161f" fill-opacity="0.9" stroke="#262633"/>
+    <circle cx="9" cy="10" r="2.5" fill="#5eead4"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+    <text class="mono" x="16" y="14" font-size="10" fill="#9a98a6">LINK OK · 2.4 GHz · 48 ms</text>
+  </g>
+</g>
+</svg>

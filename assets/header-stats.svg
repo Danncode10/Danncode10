@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none" role="img" aria-label="04 By the numbers">
+<title>04 By the numbers</title>
+<style>
+  .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+  .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  
+  .dr-prop{animation:dr-spin .16s linear infinite}
+  .dr-prop.ccw{animation-direction:reverse}
+  @keyframes dr-spin{to{transform:rotate(360deg)}}
+  .dr-hover{animation:dr-hover 3.2s ease-in-out infinite}
+  @keyframes dr-hover{50%{transform:translateY(-7px) rotate(-1.2deg)}}
+  .dr-led{animation:dr-led 1.2s steps(1) infinite}
+  .dr-led.b{animation-delay:.6s}
+  @keyframes dr-led{50%{opacity:.15}}
+  .dr-lens{animation:dr-lens 2.4s ease-in-out infinite}
+  @keyframes dr-lens{50%{opacity:.45}}
+  .tw{animation:tw 3s ease-in-out infinite}@keyframes tw{50%{opacity:.2}}
+  .spd{animation:spd .9s linear infinite}@keyframes spd{from{transform:translateY(-30px);opacity:0}50%{opacity:1}to{transform:translateY(20px);opacity:0}}
+  .sweep{animation:sweep 4s ease-in-out infinite}@keyframes sweep{0%,100%{transform:rotate(-18deg)}50%{transform:rotate(18deg)}}
+  .det{opacity:0;animation:det 3s ease-out infinite}@keyframes det{0%{opacity:0}10%,60%{opacity:1}80%,100%{opacity:0}}
+  .pkt{stroke-dasharray:14 400;animation:pkt 2.4s linear infinite}@keyframes pkt{from{stroke-dashoffset:14}to{stroke-dashoffset:-400}}
+  .sig{opacity:0;animation:sig 1.5s ease-out infinite}@keyframes sig{0%{opacity:0}30%{opacity:.9}100%{opacity:0}}
+  .wave{animation:wave 3s linear infinite}@keyframes wave{to{transform:translateX(-132px)}}
+  .lock{animation:lock 2.4s ease-in-out infinite}@keyframes lock{50%{opacity:.35}}
+  .blinkv{animation:tw 2.2s steps(2) infinite}
+  .appr{animation:appr 1.2s steps(1) infinite}@keyframes appr{50%{opacity:.15}}
+  .descend{animation:descend 5s cubic-bezier(.45,0,.3,1) infinite}@keyframes descend{0%{transform:translateY(-40px)}55%,85%{transform:translateY(34px)}100%{transform:translateY(-40px)}}
+  .shadow{animation:shadow 5s cubic-bezier(.45,0,.3,1) infinite;transform-box:fill-box;transform-origin:center}@keyframes shadow{0%,100%{transform:scale(.5);opacity:.25}55%,85%{transform:scale(1);opacity:.6}}
+  .dash{stroke-dasharray:3 7;animation:dash 1.2s linear infinite}@keyframes dash{to{stroke-dashoffset:-20}}
+</style>
+
+<defs>
+  <clipPath id="clip"><rect width="1200" height="180" rx="24"/></clipPath>
+  <clipPath id="waveClip"><rect x="0" y="-20" width="540" height="40"/></clipPath>
+  <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5eead4" stop-opacity="0.45"/><stop offset="1" stop-color="#5eead4" stop-opacity="0.04"/></linearGradient>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0a0a0f"/><stop offset="0.45" stop-color="#0a0a0f" stop-opacity="0.92"/><stop offset="0.6" stop-color="#0a0a0f" stop-opacity="0"/></linearGradient>
+  <radialGradient id="glow" cx="0.8" cy="0.4" r="0.5"><stop offset="0" stop-color="#ff7a59" stop-opacity="0.12"/><stop offset="1" stop-color="#ff7a59" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" fill-opacity="0.06"/></pattern>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="180" fill="#0a0a0f"/>
+  <rect width="1200" height="180" fill="url(#dots)"/>
+  <rect width="1200" height="180" fill="url(#glow)"/>
+  
+  <g transform="translate(640 140)"><g clip-path="url(#waveClip)"><path class="wave" d="M 0 0 L 0 0.0 L 6 4.7 L 12 7.6 L 18 8.2 L 24 7.1 L 30 6.1 L 36 6.3 L 42 7.7 L 48 9.0 L 54 8.7 L 60 5.9 L 66 1.3 L 72 -3.5 L 78 -6.5 L 84 -7.2 L 90 -6.5 L 96 -5.7 L 102 -6.3 L 108 -8.0 L 114 -9.7 L 120 -9.6 L 126 -7.0 L 132 -2.5 L 138 2.2 L 144 5.3 L 150 6.2 L 156 5.6 L 162 5.2 L 168 6.1 L 174 8.2 L 180 10.2 L 186 10.4 L 192 8.0 L 198 3.7 L 204 -0.9 L 210 -4.0 L 216 -5.0 L 222 -4.7 L 228 -4.5 L 234 -5.7 L 240 -8.2 L 246 -10.5 L 252 -11.0 L 258 -8.9 L 264 -4.8 L 270 -0.3 L 276 2.8 L 282 3.8 L 288 3.6 L 294 3.7 L 300 5.2 L 306 8.0 L 312 10.7 L 318 11.5 L 324 9.7 L 330 5.8 L 336 1.5 L 342 -1.5 L 348 -2.6 L 354 -2.5 L 360 -2.7 L 366 -4.5 L 372 -7.6 L 378 -10.6 L 384 -11.8 L 390 -10.3 L 396 -6.7 L 402 -2.6 L 408 0.3 L 414 1.3 L 420 1.2 L 426 1.7 L 432 3.7 L 438 7.1 L 444 10.4 L 450 12.0 L 456 10.8 L 462 7.5 L 468 3.6 L 474 0.9 L 480 -0.0 L 486 0.0 L 492 -0.5 L 498 -2.7 L 504 -6.4 L 510 -10.1 L 516 -11.9 L 522 -11.1 L 528 -8.1 L 534 -4.5 L 540 -2.0 L 546 -1.2 L 552 -1.3 L 558 -0.7 L 564 1.7 L 570 5.6 L 576 9.5 L 582 11.7 L 588 11.2 L 594 8.5 L 600 5.2" stroke="#ff7a59" stroke-opacity="0.7" stroke-width="1.6" fill="none"/></g></g><text class="mono" x="660" y="40" font-size="10" fill="#5d5b6a">ALT</text><text class="mono blinkv" x="660" y="55" font-size="13" fill="#f1efe9">96 m</text><text class="mono" x="660" y="72" font-size="10" fill="#5d5b6a">SPD</text><text class="mono blinkv" x="660" y="87" font-size="13" fill="#f1efe9">14 m/s</text><text class="mono" x="1110" y="40" font-size="10" fill="#5d5b6a">BAT</text><text class="mono blinkv" x="1110" y="55" font-size="13" fill="#f1efe9">87%</text><text class="mono" x="1110" y="72" font-size="10" fill="#5d5b6a">GPS</text><text class="mono blinkv" x="1110" y="87" font-size="13" fill="#f1efe9">16 sat</text>
+  <path class="dash" d="M 980 0 C 980 30, 980 20, 980 42" stroke="#ff7a59" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+  <path class="dash" d="M 980 92 C 980 140, 1030 150, 1030 180" stroke="#ff7a59" stroke-opacity="0.55" stroke-width="1.5" fill="none"/>
+  
+  <g class="lock"><path d="M 892 48 V 34 H 906" stroke="#5eead4" stroke-width="2" fill="none"/><path d="M 1068 48 V 34 H 1054" stroke="#5eead4" stroke-width="2" fill="none"/><path d="M 892 94 V 108 H 906" stroke="#5eead4" stroke-width="2" fill="none"/><path d="M 1068 94 V 108 H 1054" stroke="#5eead4" stroke-width="2" fill="none"/></g>
+  <g class=""><defs>
+  <linearGradient id="dstats-shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#55546a"/><stop offset="0.55" stop-color="#2c2b38"/><stop offset="1" stop-color="#1b1a24"/></linearGradient>
+  <linearGradient id="dstats-arm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4958"/><stop offset="1" stop-color="#22212c"/></linearGradient>
+  <linearGradient id="dstats-metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a2935"/><stop offset="0.5" stop-color="#5a596a"/><stop offset="1" stop-color="#22212c"/></linearGradient>
+  <radialGradient id="dstats-lens" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#d9fff8"/><stop offset="0.4" stop-color="#5eead4"/><stop offset="1" stop-color="#0b3b36"/></radialGradient>
+</defs>
+<g transform="translate(980 62) scale(0.62)">
+  <g class="dr-hover">
+    <path d="M -18 -6 L -60 -20" stroke="url(#dstats-arm)" stroke-width="5" stroke-linecap="round"/><path d="M 18 -6 L 60 -20" stroke="url(#dstats-arm)" stroke-width="5" stroke-linecap="round"/>
+    <g>
+    <ellipse cx="-60" cy="-29.176470588235293" rx="26" ry="6.76" fill="#f1efe9" fill-opacity="0.05" stroke="#f1efe9" stroke-opacity="0.16"/>
+    <rect x="-64.58823529411765" y="-29.176470588235293" width="9.176470588235293" height="10.705882352941176" rx="2.2941176470588234" fill="url(#dstats-metal)"/>
+    <ellipse cx="-60" cy="-29.176470588235293" rx="4.588235294117647" ry="1.6823529411764706" fill="#6b6a7a"/>
+    <g transform="translate(-60 -29.176470588235293) scale(1 0.26)"><g class="dr-prop " style="animation-delay:-0s">
+      <path d="M -26 -2.6 Q 0 -6 26 -2.6 L 26 2.6 Q 0 6 -26 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(0)"/>
+    </g></g>
+    <g transform="translate(-60 -29.176470588235293) scale(1 0.26)"><g class="dr-prop " style="animation-delay:-0.1s">
+      <path d="M -26 -2.6 Q 0 -6 26 -2.6 L 26 2.6 Q 0 6 -26 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(90)"/>
+    </g></g>
+  </g><g>
+    <ellipse cx="60" cy="-29.176470588235293" rx="26" ry="6.76" fill="#f1efe9" fill-opacity="0.05" stroke="#f1efe9" stroke-opacity="0.16"/>
+    <rect x="55.411764705882355" y="-29.176470588235293" width="9.176470588235293" height="10.705882352941176" rx="2.2941176470588234" fill="url(#dstats-metal)"/>
+    <ellipse cx="60" cy="-29.176470588235293" rx="4.588235294117647" ry="1.6823529411764706" fill="#6b6a7a"/>
+    <g transform="translate(60 -29.176470588235293) scale(1 0.26)"><g class="dr-prop ccw" style="animation-delay:-0s">
+      <path d="M -26 -2.6 Q 0 -6 26 -2.6 L 26 2.6 Q 0 6 -26 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(0)"/>
+    </g></g>
+    <g transform="translate(60 -29.176470588235293) scale(1 0.26)"><g class="dr-prop ccw" style="animation-delay:-0.1s">
+      <path d="M -26 -2.6 Q 0 -6 26 -2.6 L 26 2.6 Q 0 6 -26 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(90)"/>
+    </g></g>
+  </g>
+    <!-- body shell -->
+    <path d="M -34 -4 Q -30 -20 0 -22 Q 30 -20 34 -4 L 30 10 Q 0 18 -30 10 Z" fill="url(#dstats-shell)" stroke="#6d6c80" stroke-opacity="0.6"/>
+    <path d="M -24 -10 Q 0 -19 24 -10" stroke="#fff" stroke-opacity="0.25" stroke-width="1.5" fill="none"/>
+    <path d="M -30 6 Q 0 13 30 6" stroke="#ff7a59" stroke-width="2.2" fill="none"/>
+    <path d="M -18 4 L -80 8" stroke="url(#dstats-arm)" stroke-width="7" stroke-linecap="round"/><path d="M 18 4 L 80 8" stroke="url(#dstats-arm)" stroke-width="7" stroke-linecap="round"/>
+    <!-- gimbal camera -->
+    <rect x="-9" y="12" width="18" height="6" rx="2" fill="#24232e"/>
+    <circle cx="0" cy="24" r="9" fill="#1d1c26" stroke="#55546a"/>
+    <circle class="dr-lens" cx="0" cy="24" r="4.6" fill="url(#dstats-lens)"/>
+    <g>
+    <ellipse cx="-80" cy="-4" rx="34" ry="8.84" fill="#f1efe9" fill-opacity="0.05" stroke="#f1efe9" stroke-opacity="0.16"/>
+    <rect x="-86" y="-4" width="12" height="14" rx="3" fill="url(#dstats-metal)"/>
+    <ellipse cx="-80" cy="-4" rx="6" ry="2.2" fill="#6b6a7a"/>
+    <g transform="translate(-80 -4) scale(1 0.26)"><g class="dr-prop " style="animation-delay:-0s">
+      <path d="M -34 -2.6 Q 0 -6 34 -2.6 L 34 2.6 Q 0 6 -34 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(0)"/>
+    </g></g>
+    <g transform="translate(-80 -4) scale(1 0.26)"><g class="dr-prop " style="animation-delay:-0.1s">
+      <path d="M -34 -2.6 Q 0 -6 34 -2.6 L 34 2.6 Q 0 6 -34 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(90)"/>
+    </g></g>
+  </g><g>
+    <ellipse cx="80" cy="-4" rx="34" ry="8.84" fill="#f1efe9" fill-opacity="0.05" stroke="#f1efe9" stroke-opacity="0.16"/>
+    <rect x="74" y="-4" width="12" height="14" rx="3" fill="url(#dstats-metal)"/>
+    <ellipse cx="80" cy="-4" rx="6" ry="2.2" fill="#6b6a7a"/>
+    <g transform="translate(80 -4) scale(1 0.26)"><g class="dr-prop ccw" style="animation-delay:-0s">
+      <path d="M -34 -2.6 Q 0 -6 34 -2.6 L 34 2.6 Q 0 6 -34 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(0)"/>
+    </g></g>
+    <g transform="translate(80 -4) scale(1 0.26)"><g class="dr-prop ccw" style="animation-delay:-0.1s">
+      <path d="M -34 -2.6 Q 0 -6 34 -2.6 L 34 2.6 Q 0 6 -34 2.6 Z" fill="#f1efe9" fill-opacity="0.55" transform="rotate(90)"/>
+    </g></g>
+  </g>
+    <!-- nav lights -->
+    <circle class="dr-led" cx="-80" cy="12" r="2.6" fill="#ff5d5d"/>
+    <circle class="dr-led b" cx="80" cy="12" r="2.6" fill="#4ade80"/>
+    <circle class="dr-led" cx="0" cy="-22" r="2" fill="#f5c26b"/>
+  </g>
+</g></g>
+  
+  <rect width="1200" height="180" fill="url(#fade)"/>
+  <text class="mono" x="48" y="62" font-size="14" font-weight="700" fill="#ff7a59">04<tspan fill="#5d5b6a" font-weight="400"> / 05</tspan></text>
+  <text class="sans" x="46" y="108" font-size="38" font-weight="800" letter-spacing="-1" fill="#f1efe9">By the numbers</text>
+  <text class="mono" x="48" y="138" font-size="13" fill="#9a98a6">live from the GitHub API, refreshed daily</text>
+  <g transform="translate(881.4 8)">
+    <rect width="197.20000000000002" height="20" rx="6" fill="#16161f" fill-opacity="0.9" stroke="#262633"/>
+    <circle cx="9" cy="10" r="2.5" fill="#5eead4"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+    <text class="mono" x="16" y="14" font-size="10" fill="#9a98a6">TELEMETRY · BAT 87% · 14 m/s</text>
+  </g>
+</g>
+</svg>
