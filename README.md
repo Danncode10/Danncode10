@@ -51,3 +51,18 @@
 <p align="center">
   <img src="assets/skyline.svg" width="100%" alt="3D skyline of the last year of contributions with longest streak, current streak and best day" />
 </p>
+
+<p align="center">
+  <img src="assets/header-contact.svg" width="100%" alt="05 — Let's build something" />
+</p>
+
+<p align="center">
+  <a href="mailto:Lesterdannlopez7@gmail.com"><img src="assets/button-email.svg" width="24%" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/lester-dann-lopez-26874b190/"><img src="assets/button-linkedin.svg" width="24%" alt="LinkedIn" /></a>
+  <a href="https://atty-juan-phi.vercel.app"><img src="assets/button-website.svg" width="24%" alt="Website" /></a>
+  <a href="https://github.com/Danncode10?tab=followers"><img src="assets/button-github.svg" width="24%" alt="Follow on GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Thanks for flying by" />
+</p>
