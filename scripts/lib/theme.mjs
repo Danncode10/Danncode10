@@ -31,7 +31,7 @@ export const esc = (s) =>
 export const fmt = (n) => Number(n).toLocaleString('en-US');
 
 /** Rough text width, good enough for layout without a font engine. */
-export const textWidth = (s, size, mono = false) => String(s).length * size * (mono ? 0.6 : 0.56);
+export const textWidth = (s, size, mono = false) => String(s).length * size * (mono ? 0.6 : 0.5);
 
 /** Greedy word wrap by estimated pixel width. */
 export function wrap(text, maxWidth, size, maxLines = 3) {
