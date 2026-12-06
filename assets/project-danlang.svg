@@ -33,7 +33,7 @@
 <rect x="32" y="30" width="46" height="46" rx="13" fill="#ff7a59" fill-opacity="0.12" stroke="#ff7a59" stroke-opacity="0.3"/>
 <g transform="translate(42 40) scale(1.0833333333333333)" stroke="#ff7a59" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></g>
 <text class="sans" x="94" y="52" font-size="21" font-weight="700" letter-spacing="-0.3" fill="#f1efe9">danlang</text>
-<text class="mono" x="94" y="72" font-size="11.5" fill="#5d5b6a">Danncode10/danlang · updated 20 days ago</text>
+<text class="mono" x="94" y="72" font-size="11.5" fill="#5d5b6a">Danncode10/danlang · updated 21 days ago</text>
 <circle cx="542" cy="53" r="16" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
 <g transform="translate(534 45) scale(0.6666666666666666)" stroke="#9a98a6" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 17L17 7M8 7h9v9"/></g>
 <text class="sans" x="32" y="112" font-size="14.5" fill="#9a98a6">A small language for chat routing: readable .dan rules decide each</text>
