@@ -172,11 +172,11 @@
   </g>
 <g class="rise" style="animation-delay:1.1400000000000001s">
     <rect x="456.2" y="356" width="154.8" height="34" rx="10" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
-    <text class="mono" x="471.2" y="378" font-size="13" fill="#f1efe9" fill-opacity="0.82">107 public repos</text>
+    <text class="mono" x="471.2" y="378" font-size="13" fill="#f1efe9" fill-opacity="0.82">109 public repos</text>
   </g>
 <g class="rise" style="animation-delay:1.26s">
     <rect x="621" y="356" width="131.39999999999998" height="34" rx="10" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
-    <text class="mono" x="636" y="378" font-size="13" fill="#f1efe9" fill-opacity="0.82">387 followers</text>
+    <text class="mono" x="636" y="378" font-size="13" fill="#f1efe9" fill-opacity="0.82">388 followers</text>
   </g>
   <rect x="0" y="458" width="1200" height="2" fill="url(#edge)" opacity="0.8"/>
 </g>

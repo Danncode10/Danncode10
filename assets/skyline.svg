@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" fill="none" role="img" aria-label="5,194 contributions in the last year">
-<title>5,194 contributions in the last year</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" fill="none" role="img" aria-label="5,196 contributions in the last year">
+<title>5,196 contributions in the last year</title>
 <style>
   .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
   .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
@@ -30,7 +30,7 @@
 </defs>
 <rect x="0" y="0" width="1200" height="500" rx="24" fill="url(#floor)"/>
 <text class="sans" x="40" y="58" font-size="26" font-weight="800" letter-spacing="-0.5" fill="#f1efe9">A year of building</text>
-<text class="mono" x="40" y="82" font-size="12.5" fill="#9a98a6"><tspan fill="#ffb38a" font-weight="700">5,194</tspan> contributions in the last 12 months · every tower is one day</text>
+<text class="mono" x="40" y="82" font-size="12.5" fill="#9a98a6"><tspan fill="#ffb38a" font-weight="700">5,196</tspan> contributions in the last 12 months · every tower is one day</text>
 <g>
     <rect x="640" y="30" width="170" height="58" rx="14" fill="#f1efe9" fill-opacity="0.03" stroke="#f1efe9" stroke-opacity="0.08"/>
     <g transform="translate(654 49) scale(0.8333333333333334)" stroke="#f5c26b" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8"/></g>
@@ -380,6 +380,7 @@
 <g class="b" style="animation-delay:0.882s"><path d="M984.6,403.9 L999.7,406.7 L999.7,418.4 L984.6,415.7Z" fill="#4a2720"/><path d="M1006.5,399.8 L999.7,406.7 L999.7,418.4 L1006.5,411.6Z" fill="#321a16"/><path d="M991.5,397.1 L1006.5,399.8 L999.7,406.7 L984.6,403.9Z" fill="#773f34"/></g>
 <g class="b" style="animation-delay:0.756s"><path d="M838.1,405.5 L853.2,408.3 L853.2,420.0 L838.1,417.3Z" fill="#4a2720"/><path d="M860.0,401.4 L853.2,408.3 L853.2,420.0 L860.0,413.2Z" fill="#321a16"/><path d="M845.0,398.7 L860.0,401.4 L853.2,408.3 L838.1,405.5Z" fill="#773f34"/></g>
 <g class="b" style="animation-delay:0.846s"><path d="M941.6,415.8 L956.7,418.5 L956.7,420.0 L941.6,417.3Z" fill="#111117"/><path d="M963.5,411.7 L956.7,418.5 L956.7,420.0 L963.5,413.2Z" fill="#0c0b10"/><path d="M948.5,408.9 L963.5,411.7 L956.7,418.5 L941.6,415.8Z" fill="#1c1b25"/></g>
+<g class="b" style="animation-delay:0.936s"><path d="M1045.1,380.4 L1060.2,383.2 L1060.2,420.0 L1045.1,417.3Z" fill="#834835"/><path d="M1067.0,376.3 L1060.2,383.2 L1060.2,420.0 L1067.0,413.2Z" fill="#593124"/><path d="M1052.0,373.6 L1067.0,376.3 L1060.2,383.2 L1045.1,380.4Z" fill="#d37455"/></g>
 <g class="b" style="animation-delay:0.720s"><path d="M795.1,389.2 L810.2,392.0 L810.2,421.6 L795.1,418.9Z" fill="#733f2f"/><path d="M817.0,385.1 L810.2,392.0 L810.2,421.6 L817.0,414.8Z" fill="#4e2a20"/><path d="M802.0,382.3 L817.0,385.1 L810.2,392.0 L795.1,389.2Z" fill="#b9654b"/></g>
 <g class="b" style="animation-delay:0.810s"><path d="M898.6,391.7 L913.7,394.4 L913.7,421.6 L898.6,418.9Z" fill="#6d3b2d"/><path d="M920.5,387.5 L913.7,394.4 L913.7,421.6 L920.5,414.8Z" fill="#4a281e"/><path d="M905.5,384.8 L920.5,387.5 L913.7,394.4 L898.6,391.7Z" fill="#b05f48"/></g>
 <g class="b" style="animation-delay:0.900s"><path d="M1002.1,417.4 L1017.2,420.1 L1017.2,421.6 L1002.1,418.9Z" fill="#111117"/><path d="M1024.0,413.3 L1017.2,420.1 L1017.2,421.6 L1024.0,414.8Z" fill="#0c0b10"/><path d="M1009.0,410.5 L1024.0,413.3 L1017.2,420.1 L1002.1,417.4Z" fill="#1c1b25"/></g>
@@ -392,6 +393,7 @@
 <g class="b" style="animation-delay:0.882s"><path d="M976.6,422.2 L991.7,424.9 L991.7,426.4 L976.6,423.7Z" fill="#111117"/><path d="M998.5,418.1 L991.7,424.9 L991.7,426.4 L998.5,419.6Z" fill="#0c0b10"/><path d="M983.5,415.3 L998.5,418.1 L991.7,424.9 L976.6,422.2Z" fill="#1c1b25"/></g>
 <g class="b" style="animation-delay:0.756s"><path d="M830.1,395.6 L845.2,398.4 L845.2,428.0 L830.1,425.3Z" fill="#733f2f"/><path d="M852.0,391.5 L845.2,398.4 L845.2,428.0 L852.0,421.2Z" fill="#4e2a20"/><path d="M837.0,388.7 L852.0,391.5 L845.2,398.4 L830.1,395.6Z" fill="#b9654b"/></g>
 <g class="b" style="animation-delay:0.846s"><path d="M933.6,423.8 L948.7,426.5 L948.7,428.0 L933.6,425.3Z" fill="#111117"/><path d="M955.5,419.7 L948.7,426.5 L948.7,428.0 L955.5,421.2Z" fill="#0c0b10"/><path d="M940.5,416.9 L955.5,419.7 L948.7,426.5 L933.6,423.8Z" fill="#1c1b25"/></g>
+<g class="b" style="animation-delay:0.936s"><path d="M1037.1,423.8 L1052.2,426.5 L1052.2,428.0 L1037.1,425.3Z" fill="#111117"/><path d="M1059.0,419.7 L1052.2,426.5 L1052.2,428.0 L1059.0,421.2Z" fill="#0c0b10"/><path d="M1044.0,416.9 L1059.0,419.7 L1052.2,426.5 L1037.1,423.8Z" fill="#1c1b25"/></g>
 <g class="b" style="animation-delay:0.810s"><path d="M890.6,409.5 L905.7,412.2 L905.7,429.6 L890.6,426.9Z" fill="#572f25"/><path d="M912.5,405.3 L905.7,412.2 L905.7,429.6 L912.5,422.8Z" fill="#3b2019"/><path d="M897.5,402.6 L912.5,405.3 L905.7,412.2 L890.6,409.5Z" fill="#8c4b3b"/></g>
 <g class="b" style="animation-delay:0.900s"><path d="M994.1,425.4 L1009.2,428.1 L1009.2,429.6 L994.1,426.9Z" fill="#111117"/><path d="M1016.0,421.3 L1009.2,428.1 L1009.2,429.6 L1016.0,422.8Z" fill="#0c0b10"/><path d="M1001.0,418.5 L1016.0,421.3 L1009.2,428.1 L994.1,425.4Z" fill="#1c1b25"/></g>
 <g class="b" style="animation-delay:0.774s"><path d="M847.6,427.0 L862.7,429.7 L862.7,431.2 L847.6,428.5Z" fill="#111117"/><path d="M869.5,422.9 L862.7,429.7 L862.7,431.2 L869.5,424.4Z" fill="#0c0b10"/><path d="M854.5,420.1 L869.5,422.9 L862.7,429.7 L847.6,427.0Z" fill="#1c1b25"/></g>
