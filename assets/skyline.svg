@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" fill="none" role="img" aria-label="5,499 contributions in the last year">
-<title>5,499 contributions in the last year</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" fill="none" role="img" aria-label="5,697 contributions in the last year">
+<title>5,697 contributions in the last year</title>
 <style>
   .sans{font-family:'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
   .mono{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
@@ -30,7 +30,7 @@
 </defs>
 <rect x="0" y="0" width="1200" height="500" rx="24" fill="url(#floor)"/>
 <text class="sans" x="40" y="58" font-size="26" font-weight="800" letter-spacing="-0.5" fill="#f1efe9">A year of building</text>
-<text class="mono" x="40" y="82" font-size="12.5" fill="#9a98a6"><tspan fill="#ffb38a" font-weight="700">5,499</tspan> contributions in the last 12 months · every tower is one day</text>
+<text class="mono" x="40" y="82" font-size="12.5" fill="#9a98a6"><tspan fill="#ffb38a" font-weight="700">5,697</tspan> contributions in the last 12 months · every tower is one day</text>
 <g>
     <rect x="640" y="30" width="170" height="58" rx="14" fill="#f1efe9" fill-opacity="0.03" stroke="#f1efe9" stroke-opacity="0.08"/>
     <g transform="translate(654 49) scale(0.8333333333333334)" stroke="#f5c26b" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 4h10v5a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8"/></g>
@@ -40,7 +40,7 @@
 <g>
     <rect x="822" y="30" width="170" height="58" rx="14" fill="#f1efe9" fill-opacity="0.03" stroke="#f1efe9" stroke-opacity="0.08"/>
     <g transform="translate(836 49) scale(0.8333333333333334)" stroke="#ff7a59" stroke-width="2.16" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6.5-4-10-1.5 2-2 3.5-2.2 5.2C11.5 8.5 10 7 9.5 5 7 8 5 11 5 15a7 7 0 0 0 7 7z"/></g>
-    <text class="sans" x="868" y="57" font-size="19" font-weight="700" fill="#f1efe9">4 days</text>
+    <text class="sans" x="868" y="57" font-size="19" font-weight="700" fill="#f1efe9">5 days</text>
     <text class="mono" x="868" y="75" font-size="10" letter-spacing="0.4" fill="#9a98a6">CURRENT STREAK</text>
   </g>
 <g>
@@ -411,11 +411,12 @@
 <g class="b" style="animation-delay:0.918s"><path d="M1003.6,426.3 L1018.7,429.1 L1018.7,440.8 L1003.6,438.1Z" fill="#4a2720"/><path d="M1025.5,422.2 L1018.7,429.1 L1018.7,440.8 L1025.5,434.0Z" fill="#321a16"/><path d="M1010.5,419.5 L1025.5,422.2 L1018.7,429.1 L1003.6,426.3Z" fill="#773f34"/></g>
 <g class="b" style="animation-delay:0.882s"><path d="M960.6,438.2 L975.7,440.9 L975.7,442.4 L960.6,439.7Z" fill="#111117"/><path d="M982.5,434.1 L975.7,440.9 L975.7,442.4 L982.5,435.6Z" fill="#0c0b10"/><path d="M967.5,431.3 L982.5,434.1 L975.7,440.9 L960.6,438.2Z" fill="#1c1b25"/></g>
 <g class="b" style="animation-delay:0.846s"><path d="M917.6,439.8 L932.7,442.5 L932.7,444.0 L917.6,441.3Z" fill="#111117"/><path d="M939.5,435.7 L932.7,442.5 L932.7,444.0 L939.5,437.2Z" fill="#0c0b10"/><path d="M924.5,432.9 L939.5,435.7 L932.7,442.5 L917.6,439.8Z" fill="#1c1b25"/></g>
-<g class="b" style="animation-delay:0.936s"><path d="M1021.1,372.1 L1036.2,374.8 L1036.2,444.0 L1021.1,441.3Z" fill="#9c4c37"/><path d="M1043.0,367.9 L1036.2,374.8 L1036.2,444.0 L1043.0,437.2Z" fill="#693325"/><path d="M1028.0,365.2 L1043.0,367.9 L1036.2,374.8 L1021.1,372.1Z" fill="#fb7a59"/></g>
+<g class="b" style="animation-delay:0.936s"><path d="M1021.1,349.7 L1036.2,352.5 L1036.2,444.0 L1021.1,441.3Z" fill="#9e5f47"/><path d="M1043.0,345.6 L1036.2,352.5 L1036.2,444.0 L1043.0,437.2Z" fill="#6b4030"/><path d="M1028.0,342.8 L1043.0,345.6 L1036.2,352.5 L1021.1,349.7Z" fill="#ff9973"/></g>
 <g class="b" style="animation-delay:0.900s"><path d="M978.1,441.4 L993.2,444.1 L993.2,445.6 L978.1,442.9Z" fill="#111117"/><path d="M1000.0,437.3 L993.2,444.1 L993.2,445.6 L1000.0,438.8Z" fill="#0c0b10"/><path d="M985.0,434.5 L1000.0,437.3 L993.2,444.1 L978.1,441.4Z" fill="#1c1b25"/></g>
 <g class="b" style="animation-delay:0.864s"><path d="M935.1,432.7 L950.2,435.5 L950.2,447.2 L935.1,444.5Z" fill="#4a2720"/><path d="M957.0,428.6 L950.2,435.5 L950.2,447.2 L957.0,440.4Z" fill="#321a16"/><path d="M942.0,425.9 L957.0,428.6 L950.2,435.5 L935.1,432.7Z" fill="#773f34"/></g>
 <g class="b" style="animation-delay:0.918s"><path d="M995.6,444.6 L1010.7,447.3 L1010.7,448.8 L995.6,446.1Z" fill="#111117"/><path d="M1017.5,440.5 L1010.7,447.3 L1010.7,448.8 L1017.5,442.0Z" fill="#0c0b10"/><path d="M1002.5,437.7 L1017.5,440.5 L1010.7,447.3 L995.6,444.6Z" fill="#1c1b25"/></g>
 <g class="b" style="animation-delay:0.882s"><path d="M952.6,446.2 L967.7,448.9 L967.7,450.4 L952.6,447.7Z" fill="#111117"/><path d="M974.5,442.1 L967.7,448.9 L967.7,450.4 L974.5,443.6Z" fill="#0c0b10"/><path d="M959.5,439.3 L974.5,442.1 L967.7,448.9 L952.6,446.2Z" fill="#1c1b25"/></g>
+<g class="b" style="animation-delay:0.936s"><path d="M1013.1,353.4 L1028.2,356.1 L1028.2,452.0 L1013.1,449.3Z" fill="#9e634c"/><path d="M1035.0,349.3 L1028.2,356.1 L1028.2,452.0 L1035.0,445.2Z" fill="#6b4333"/><path d="M1020.0,346.5 L1035.0,349.3 L1028.2,356.1 L1013.1,353.4Z" fill="#ffa07a"/></g>
 <g class="b" style="animation-delay:0.900s"><path d="M970.1,449.4 L985.2,452.1 L985.2,453.6 L970.1,450.9Z" fill="#111117"/><path d="M992.0,445.3 L985.2,452.1 L985.2,453.6 L992.0,446.8Z" fill="#0c0b10"/><path d="M977.0,442.5 L992.0,445.3 L985.2,452.1 L970.1,449.4Z" fill="#1c1b25"/></g>
 <g class="b" style="animation-delay:0.918s"><path d="M987.6,379.2 L1002.7,381.9 L1002.7,456.8 L987.6,454.1Z" fill="#9e4e39"/><path d="M1009.5,375.0 L1002.7,381.9 L1002.7,456.8 L1009.5,450.0Z" fill="#6b3527"/><path d="M994.5,372.3 L1009.5,375.0 L1002.7,381.9 L987.6,379.2Z" fill="#ff7d5c"/></g>
 <text class="mono" x="94.0" y="312.0" font-size="11" fill="#5d5b6a">Dec</text><text class="mono" x="164.0" y="324.8" font-size="11" fill="#5d5b6a">Jan</text><text class="mono" x="234.0" y="337.6" font-size="11" fill="#5d5b6a">Feb</text><text class="mono" x="304.0" y="350.4" font-size="11" fill="#5d5b6a">Mar</text><text class="mono" x="391.5" y="366.4" font-size="11" fill="#5d5b6a">Apr</text><text class="mono" x="461.5" y="379.2" font-size="11" fill="#5d5b6a">May</text><text class="mono" x="549.0" y="395.2" font-size="11" fill="#5d5b6a">Jun</text><text class="mono" x="619.0" y="408.0" font-size="11" fill="#5d5b6a">Jul</text><text class="mono" x="689.0" y="420.8" font-size="11" fill="#5d5b6a">Aug</text><text class="mono" x="776.5" y="436.8" font-size="11" fill="#5d5b6a">Sep</text><text class="mono" x="846.5" y="449.6" font-size="11" fill="#5d5b6a">Oct</text><text class="mono" x="916.5" y="462.4" font-size="11" fill="#5d5b6a">Nov</text>

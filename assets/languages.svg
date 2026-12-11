@@ -29,20 +29,20 @@
 <rect x="0.5" y="0.5" width="589" height="319" rx="20" stroke="url(#lg-edge)"/>
 <defs><clipPath id="barClip"><rect x="30" y="92" width="530" height="14" rx="7"/></clipPath></defs>
 <text class="sans" x="30" y="46" font-size="20" font-weight="700" fill="#f1efe9">Languages I write</text>
-<text class="mono" x="30" y="68" font-size="11.5" fill="#9a98a6">by code size across 109 public repos</text>
-<g clip-path="url(#barClip)"><rect class="grow" x="30.0" y="92" width="242.5" height="14" fill="#3572A5" style="animation-delay:0.15s"/>
-<rect class="grow" x="274.5" y="92" width="86.1" height="14" fill="#e34c26" style="animation-delay:0.22s"/>
-<rect class="grow" x="362.5" y="92" width="80.9" height="14" fill="#f1e05a" style="animation-delay:0.29000000000000004s"/>
-<rect class="grow" x="445.4" y="92" width="72.4" height="14" fill="#3178c6" style="animation-delay:0.36s"/>
-<rect class="grow" x="519.8" y="92" width="17.2" height="14" fill="#89e051" style="animation-delay:0.43000000000000005s"/>
-<rect class="grow" x="539.0" y="92" width="5.4" height="14" fill="#663399" style="animation-delay:0.5s"/>
+<text class="mono" x="30" y="68" font-size="11.5" fill="#9a98a6">by code size across 110 public repos</text>
+<g clip-path="url(#barClip)"><rect class="grow" x="30.0" y="92" width="242.8" height="14" fill="#3572A5" style="animation-delay:0.15s"/>
+<rect class="grow" x="274.8" y="92" width="86.0" height="14" fill="#e34c26" style="animation-delay:0.22s"/>
+<rect class="grow" x="362.7" y="92" width="80.8" height="14" fill="#f1e05a" style="animation-delay:0.29000000000000004s"/>
+<rect class="grow" x="445.6" y="92" width="72.3" height="14" fill="#3178c6" style="animation-delay:0.36s"/>
+<rect class="grow" x="519.9" y="92" width="17.2" height="14" fill="#89e051" style="animation-delay:0.43000000000000005s"/>
+<rect class="grow" x="539.1" y="92" width="5.4" height="14" fill="#663399" style="animation-delay:0.5s"/>
 <rect class="grow" x="546.4" y="92" width="3.9" height="14" fill="#dea584" style="animation-delay:0.5700000000000001s"/>
 <rect class="grow" x="552.3" y="92" width="1.5" height="14" fill="#336790" style="animation-delay:0.64s"/>
 <rect class="grow" x="555.8" y="92" width="2.2" height="14" fill="#5d5b6a" style="animation-delay:0.7100000000000001s"/></g>
 <g class="up" style="animation-delay:0.3s">
     <circle cx="36" cy="144" r="5" fill="#3572A5"/>
     <text class="sans" x="50" y="148" font-size="14" font-weight="600" fill="#f1efe9">Python</text>
-    <text class="mono" x="278" y="148" font-size="12.5" fill="#9a98a6" text-anchor="end">46.1%</text>
+    <text class="mono" x="278" y="148" font-size="12.5" fill="#9a98a6" text-anchor="end">46.2%</text>
     <rect x="50" y="157" width="228" height="4" rx="2" fill="#f1efe9" fill-opacity="0.06"/>
     <rect x="50" y="157" width="228.0" height="4" rx="2" fill="#3572A5"/>
   </g>
@@ -51,21 +51,21 @@
     <text class="sans" x="322" y="148" font-size="14" font-weight="600" fill="#f1efe9">HTML</text>
     <text class="mono" x="550" y="148" font-size="12.5" fill="#9a98a6" text-anchor="end">16.6%</text>
     <rect x="322" y="157" width="228" height="4" rx="2" fill="#f1efe9" fill-opacity="0.06"/>
-    <rect x="322" y="157" width="82.1" height="4" rx="2" fill="#e34c26"/>
+    <rect x="322" y="157" width="82.0" height="4" rx="2" fill="#e34c26"/>
   </g>
 <g class="up" style="animation-delay:0.42s">
     <circle cx="36" cy="186" r="5" fill="#f1e05a"/>
     <text class="sans" x="50" y="190" font-size="14" font-weight="600" fill="#f1efe9">JavaScript</text>
     <text class="mono" x="278" y="190" font-size="12.5" fill="#9a98a6" text-anchor="end">15.6%</text>
     <rect x="50" y="199" width="228" height="4" rx="2" fill="#f1efe9" fill-opacity="0.06"/>
-    <rect x="50" y="199" width="77.3" height="4" rx="2" fill="#f1e05a"/>
+    <rect x="50" y="199" width="77.1" height="4" rx="2" fill="#f1e05a"/>
   </g>
 <g class="up" style="animation-delay:0.48s">
     <circle cx="308" cy="186" r="5" fill="#3178c6"/>
     <text class="sans" x="322" y="190" font-size="14" font-weight="600" fill="#f1efe9">TypeScript</text>
     <text class="mono" x="550" y="190" font-size="12.5" fill="#9a98a6" text-anchor="end">14.0%</text>
     <rect x="322" y="199" width="228" height="4" rx="2" fill="#f1efe9" fill-opacity="0.06"/>
-    <rect x="322" y="199" width="69.4" height="4" rx="2" fill="#3178c6"/>
+    <rect x="322" y="199" width="69.2" height="4" rx="2" fill="#3178c6"/>
   </g>
 <g class="up" style="animation-delay:0.54s">
     <circle cx="36" cy="228" r="5" fill="#89e051"/>
