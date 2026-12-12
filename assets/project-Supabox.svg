@@ -33,7 +33,7 @@
 <rect x="32" y="30" width="46" height="46" rx="13" fill="#a78bfa" fill-opacity="0.12" stroke="#a78bfa" stroke-opacity="0.3"/>
 <g transform="translate(42 40) scale(1.0833333333333333)" stroke="#a78bfa" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></g>
 <text class="sans" x="94" y="52" font-size="21" font-weight="700" letter-spacing="-0.3" fill="#f1efe9">Supabox</text>
-<text class="mono" x="94" y="72" font-size="11.5" fill="#5d5b6a">Danncode10/Supabox · updated 1 mo ago</text>
+<text class="mono" x="94" y="72" font-size="11.5" fill="#5d5b6a">Danncode10/Supabox · updated 2 mo ago</text>
 <circle cx="542" cy="53" r="16" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
 <g transform="translate(534 45) scale(0.6666666666666666)" stroke="#9a98a6" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 17L17 7M8 7h9v9"/></g>
 <text class="sans" x="32" y="112" font-size="14.5" fill="#9a98a6">Image labeling and YOLOv8 training workspace built with Next.js and</text>
