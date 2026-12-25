@@ -33,7 +33,7 @@
 <rect x="32" y="30" width="46" height="46" rx="13" fill="#f5c26b" fill-opacity="0.12" stroke="#f5c26b" stroke-opacity="0.3"/>
 <g transform="translate(42 40) scale(1.0833333333333333)" stroke="#f5c26b" stroke-width="1.66" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3h2.8l2.4 12.2a1.8 1.8 0 0 0 1.8 1.5h8.6a1.8 1.8 0 0 0 1.8-1.4L21.5 8H6.2"/></g>
 <text class="sans" x="94" y="52" font-size="21" font-weight="700" letter-spacing="-0.3" fill="#f1efe9">lumber-pos</text>
-<text class="mono" x="94" y="72" font-size="11.5" fill="#5d5b6a">Danncode10/lumber-pos · updated 2 days ago</text>
+<text class="mono" x="94" y="72" font-size="11.5" fill="#5d5b6a">Danncode10/lumber-pos · updated 3 days ago</text>
 <circle cx="542" cy="53" r="16" fill="#f1efe9" fill-opacity="0.04" stroke="#f1efe9" stroke-opacity="0.12"/>
 <g transform="translate(534 45) scale(0.6666666666666666)" stroke="#9a98a6" stroke-width="2.70" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M7 17L17 7M8 7h9v9"/></g>
 <text class="sans" x="32" y="112" font-size="14.5" fill="#9a98a6">Lumber and hardware point of sale for the Philippines (desktop: macOS,</text>
